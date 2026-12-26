@@ -1,5 +1,5 @@
 {
- "generated": 1798300298.5006895,
+ "generated": 1798301502.838889,
  "ofertas": [
   {
    "ref": "85d8f2635667",
@@ -11,6 +11,17 @@
    "comparacion": "44% por debajo de la mediana (90 EUR)",
    "descripcion": "Módulo de memoria RAM Lenovo DDR4 con una capacidad de 16GB y una velocidad de 2666MHz.\n\n- Formato U-DIMM.\n- Fabricación estándar.",
    "url": "https://es.wallapop.com/item/memoria-ram-lenovo-ddr4-16gb-2666mhz-1338283219"
+  },
+  {
+   "ref": "d624810f6e5d",
+   "watch": "SSD NVMe 1TB",
+   "id": "x6qvlk35mqjy",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD NVMe Intel 1TB",
+   "precio_eur": 90.0,
+   "comparacion": "36% por debajo de la mediana (140 EUR)",
+   "descripcion": "Unidad de almacenamiento SSD NVMe de 1TB, con formato compacto para instalación interna.\n\n- Modelo Intel 660p Series.\n- Conexión M.2.\nMotivo de venta lo tenia guardado por si me armaba otra computadora gaming pero comprare una  MacBook y no necesito este",
+   "url": "https://es.wallapop.com/item/ssd-nvme-intel-1tb-1338286590"
   }
  ]
 }
