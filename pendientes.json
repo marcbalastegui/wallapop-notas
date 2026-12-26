@@ -1,27 +1,104 @@
 {
- "generated": 1798301502.838889,
+ "generated": 1798324599.6895866,
  "ofertas": [
   {
-   "ref": "85d8f2635667",
-   "watch": "RAM DIMM DDR4 16GB (PC)",
-   "id": "vjr4yk22ow6k",
-   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
-   "titulo": "Memoria RAM Lenovo DDR4 16GB 2666MHz",
-   "precio_eur": 50.0,
-   "comparacion": "44% por debajo de la mediana (90 EUR)",
-   "descripcion": "Módulo de memoria RAM Lenovo DDR4 con una capacidad de 16GB y una velocidad de 2666MHz.\n\n- Formato U-DIMM.\n- Fabricación estándar.",
-   "url": "https://es.wallapop.com/item/memoria-ram-lenovo-ddr4-16gb-2666mhz-1338283219"
+   "ref": "5c35e92adcb5",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "ejkp2xyokyzx",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "RAM Ramaxel 8GB DDR4 2666 MHz SO-DIMM",
+   "precio_eur": 20.0,
+   "comparacion": "69% por debajo de la mediana (65 EUR)",
+   "descripcion": "Vendo módulo RAM Ramaxel original de Lenovo, en perfecto estado, extraído de un Lenovo Yoga 520-14IKB para actualizar a 16 GB. Características técnicas: Marca: Ramaxel Modelo: RMSA3260MH78HAF-2666 Capacidad: 8 GB Tecnología: DDR4 Frecuencia: 2666 MHz Formato: SO-DIMM 260 pines Configuración: 1Rx8 Voltaje: 1,2 V Código Lenovo FRU: 01AG818 Compatible con portátiles y mini PC que admiten memorias DDR4 SO-DIMM. Solo se vende para actualización de hardware.",
+   "url": "https://es.wallapop.com/item/ram-ramaxel-8gb-ddr4-2666-mhz-so-dimm-1338325747"
   },
   {
-   "ref": "d624810f6e5d",
-   "watch": "SSD NVMe 1TB",
-   "id": "x6qvlk35mqjy",
-   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
-   "titulo": "SSD NVMe Intel 1TB",
-   "precio_eur": 90.0,
-   "comparacion": "36% por debajo de la mediana (140 EUR)",
-   "descripcion": "Unidad de almacenamiento SSD NVMe de 1TB, con formato compacto para instalación interna.\n\n- Modelo Intel 660p Series.\n- Conexión M.2.\nMotivo de venta lo tenia guardado por si me armaba otra computadora gaming pero comprare una  MacBook y no necesito este",
-   "url": "https://es.wallapop.com/item/ssd-nvme-intel-1tb-1338286590"
+   "ref": "39f703646204",
+   "watch": "RAM DIMM DDR4 16GB (PC)",
+   "id": "8j3pvmqmy769",
+   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
+   "titulo": "Memoria RAM Kingston 16GB DDR4 2666MHz",
+   "precio_eur": 55.0,
+   "comparacion": "39% por debajo de la mediana (90 EUR)",
+   "descripcion": "Módulo de memoria RAM Kingston con una capacidad de 16GB, diseñado para equipos compatibles con tecnología DDR4.\n\n- Velocidad de 2666MHz.\n- Formato DIMM.",
+   "url": "https://es.wallapop.com/item/memoria-ram-kingston-16gb-ddr4-2666mhz-1338315910"
+  },
+  {
+   "ref": "cac0fa9a886f",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "nz0r9gq2x3zo",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM HyperX DDR4 SODIMM 8GB 2400MHz",
+   "precio_eur": 22.0,
+   "comparacion": "27% por debajo de la mediana (30 EUR)",
+   "descripcion": "Memoria RAM SODIMM de 8GB, ideal para actualizar portátiles. Tecnología DDR4. Frecuencia de 2400MHz. Latencia CL14.",
+   "url": "https://es.wallapop.com/item/memoria-ram-hyperx-ddr4-sodimm-8gb-2400mhz-1338335151"
+  },
+  {
+   "ref": "4779aea92583",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "vjr4ykwlmw6k",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "RAM SK hynix 16GB (2x8GB) DDR4 3200MHz",
+   "precio_eur": 50.0,
+   "comparacion": "26% por debajo de la mediana (67 EUR)",
+   "descripcion": "Vendo kit de memoria RAM para portátil SK hynix de 16GB (2x8GB) DDR4 3200MHz.\nModelo exacto: HMAA1GS6CJR6N-XN (idénticas, ideales para Dual Channel).\nCaracterísticas:\n• Capacidad: 16GB (2 módulos de 8GB)\n• Tipo: DDR4-3200AA (PC4-3200AA / 3200MHz)\nEstado: Usadas, en perfecto estado de funcionamiento (retiradas de un portátil por ampliación).\nTrato en mano en Santander o envío por Wallapop Envíos. Cualquier duda, pregunta sin compromiso.",
+   "url": "https://es.wallapop.com/item/ram-sk-hynix-16gb-2x8gb-ddr4-3200mhz-1338328843"
+  },
+  {
+   "ref": "5aa2cd481e54",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "wzyyel2775z5",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "RAM Kingston 16GB (2x8GB) DDR4 3200MHz SO-DIMM",
+   "precio_eur": 50.0,
+   "comparacion": "23% por debajo de la mediana (65 EUR)",
+   "descripcion": "Módulos de memoria RAM Kingston en formato SO-DIMM, diseñados para portátiles.\n\n- Kit de 2 unidades de 8GB cada una.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
+   "url": "https://es.wallapop.com/item/ram-kingston-16gb-2x8gb-ddr4-3200mhz-so-dimm-1338330892"
+  },
+  {
+   "ref": "15555f817545",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "pzpd8y41lkz3",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Samsung DDR4 8GB",
+   "precio_eur": 26.0,
+   "comparacion": "13% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 de 8GB, con diseño compacto y funcional.\n\n- Formato SO-DIMM para portátil.\n- Velocidad 2400T.",
+   "url": "https://es.wallapop.com/item/memoria-ram-samsung-ddr4-8gb-1338303702"
+  },
+  {
+   "ref": "38af1a165dbe",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "nz0r9gk89rzo",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM 8GB DDR4 2666MHz ValueTech, SK hynix",
+   "precio_eur": 28.0,
+   "comparacion": "7% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 con formato SODIMM, diseñado para portátiles.\n\nMarca ValueTech con chips de Sk hynix\n- Capacidad de 8GB.\n- Velocidad de 2666MHz.",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-2666mhz-valuetech-sk-hynix-1338304903"
+  },
+  {
+   "ref": "5c8a63982a5d",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "ejkp2x172yzx",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Kingston 8GB DDR4 2666MHz CL19 DIMM KCP426NS8/8",
+   "precio_eur": 28.0,
+   "comparacion": "7% por debajo de la mediana (30 EUR)",
+   "descripcion": "Kingston KCP426SS8/8 8GB DDR4 2666MHz Laptop RAM\n\n• Type: DDR4\n• Capacity: 8GB\n• Brand: Kingston\n• Model: KCP426SS8/8\n• Speed: 2666 MHz\n• Form Factor: SO-DIMM\n• Voltage: 1.2 V\n\nCondition:",
+   "url": "https://es.wallapop.com/item/kingston-8gb-ddr4-2666mhz-cl19-dimm-kcp426ns8-8-1338379795"
+  },
+  {
+   "ref": "c95e92ea04b8",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "qjw2lekeywjo",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM 8GB DDR4 3200MHz SO-DIMM SK Hynix",
+   "precio_eur": 35.0,
+   "comparacion": "17% por encima de la mediana (30 EUR)",
+   "descripcion": "Vendo módulo de memoria RAM de 8 GB DDR4 SO-DIMM para portátil, en perfecto estado y funcionando sin problemas.\n\nEspecificaciones:\n- Capacidad: 8 GB (1Rx8)\n- Tipo: DDR4 SO-DIMM (portátil)\n- Velocidad: 3200 MHz (PC4-3200AA-SA2-11)\n- Marca y modelo: SK Hynix HMA81GS6DJR8N-XN\n\nEstado y comprobación:\n- Contactos dorados y placa limpios y sin daños (ver fotos).\n- Comprobado con Memtest86+: 1 pasada completa con 0 errores (captura adjunta).\n\nSe envía bien protegida.\n",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-3200mhz-so-dimm-sk-hynix-1338343553"
   }
  ]
 }
