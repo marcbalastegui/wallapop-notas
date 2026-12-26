@@ -1,4 +1,16 @@
 {
- "generated": 1798297890.4585106,
- "ofertas": []
+ "generated": 1798300298.5006895,
+ "ofertas": [
+  {
+   "ref": "85d8f2635667",
+   "watch": "RAM DIMM DDR4 16GB (PC)",
+   "id": "vjr4yk22ow6k",
+   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
+   "titulo": "Memoria RAM Lenovo DDR4 16GB 2666MHz",
+   "precio_eur": 50.0,
+   "comparacion": "44% por debajo de la mediana (90 EUR)",
+   "descripcion": "Módulo de memoria RAM Lenovo DDR4 con una capacidad de 16GB y una velocidad de 2666MHz.\n\n- Formato U-DIMM.\n- Fabricación estándar.",
+   "url": "https://es.wallapop.com/item/memoria-ram-lenovo-ddr4-16gb-2666mhz-1338283219"
+  }
+ ]
 }
