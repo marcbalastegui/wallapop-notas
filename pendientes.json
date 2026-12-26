@@ -1,5 +1,5 @@
 {
- "generated": 1798324599.6895866,
+ "generated": 1798325501.9142022,
  "ofertas": [
   {
    "ref": "5c35e92adcb5",
@@ -11,6 +11,28 @@
    "comparacion": "69% por debajo de la mediana (65 EUR)",
    "descripcion": "Vendo módulo RAM Ramaxel original de Lenovo, en perfecto estado, extraído de un Lenovo Yoga 520-14IKB para actualizar a 16 GB. Características técnicas: Marca: Ramaxel Modelo: RMSA3260MH78HAF-2666 Capacidad: 8 GB Tecnología: DDR4 Frecuencia: 2666 MHz Formato: SO-DIMM 260 pines Configuración: 1Rx8 Voltaje: 1,2 V Código Lenovo FRU: 01AG818 Compatible con portátiles y mini PC que admiten memorias DDR4 SO-DIMM. Solo se vende para actualización de hardware.",
    "url": "https://es.wallapop.com/item/ram-ramaxel-8gb-ddr4-2666-mhz-so-dimm-1338325747"
+  },
+  {
+   "ref": "61885b17262f",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "36e89w95qq6d",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Portátil 8GB DDR4 2400MHz",
+   "precio_eur": 28.0,
+   "comparacion": "59% por debajo de la mediana (67 EUR)",
+   "descripcion": "Vendo módulo de memoria RAM original para portátil Ramaxel de 8 GB DDR4 en perfecto estado de funcionamiento.\nMotivo de venta: Extraída de un Lenovo ThinkPad X270 por ampliación a 16 GB.\nEspecificaciones técnicas:\n• Capacidad: 8 GB (1x8 GB)\n• Tipo: DDR4 SO-DIMM (para portátil / mini PC)\n• Velocidad / Estándar: 2400 MHz (PC4-2400T-SA1-11)\n• Configuración: 1Rx8 (chips Micron)\n• Referencia: RMSA3260MB78HAF-2400 / Lenovo FRU PN: 01AG702\nFunciona perfectamente y los contactos están intactos. Compatible con portátiles que admitan DDR4 SO-DIMM (especialmente Lenovo ThinkPad).",
+   "url": "https://es.wallapop.com/item/memoria-ram-portatil-8gb-ddr4-2400mhz-1338388415"
+  },
+  {
+   "ref": "6024513f686e",
+   "watch": "SSD NVMe 1TB",
+   "id": "qzm7g4g78yzv",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD Kingston NV2 1TB NVMe M.2",
+   "precio_eur": 85.0,
+   "comparacion": "39% por debajo de la mediana (140 EUR)",
+   "descripcion": "Unidad de estado sólido Kingston NV2 con interfaz PCIe 4.0 NVMe M.2.  (tengo 6 unidades)\n\n- Capacidad de 1TB.\n- Velocidad de lectura de hasta 3500MB/s.\n- Formato compacto M.2.",
+   "url": "https://es.wallapop.com/item/ssd-kingston-nv2-1tb-nvme-m-2-1338388780"
   },
   {
    "ref": "39f703646204",
