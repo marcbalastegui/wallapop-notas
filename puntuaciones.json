@@ -1,4 +1,13 @@
 [
-  {"ref": "85d8f2635667", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
-  {"ref": "d624810f6e5d", "nota": 6, "motivo": "Intel 660p de 1 TB, 36% más barato, pero es Gen3 QLC, lento; dice que lo tenía guardado, sin indicar salud."}
+  {"ref": "5c35e92adcb5", "nota": 2, "motivo": "Es de 8 GB y buscas 16 GB; además va a 2666 MHz, aunque 20 € es barato para uno de 8 GB."},
+  {"ref": "61885b17262f", "nota": 1, "motivo": "Es de 8 GB y buscas 16 GB; además solo va a 2400 MHz."},
+  {"ref": "6024513f686e", "nota": 8, "motivo": "Kingston NV2 de 1 TB Gen4 a 85 €, encaje y muy buen precio; tiene 6 unidades y no indica estado ni salud."},
+  {"ref": "39f703646204", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
+  {"ref": "cac0fa9a886f", "nota": 5, "motivo": "HyperX SO-DIMM de 8 GB, 27% más barata, pero a 2400 MHz y sin detallar el estado."},
+  {"ref": "4779aea92583", "nota": 3, "motivo": "SK hynix SO-DIMM 3200 en buen estado, pero es un kit 2x8 GB y buscas un solo módulo de 16 GB."},
+  {"ref": "5aa2cd481e54", "nota": 3, "motivo": "Kingston SO-DIMM 3200, pero es un kit 2x8 GB y no un módulo de 16 GB; estado sin detallar."},
+  {"ref": "15555f817545", "nota": 4, "motivo": "Samsung SO-DIMM de 8 GB, solo 13% más barata y a 2400 MHz; estado sin detallar."},
+  {"ref": "38af1a165dbe", "nota": 5, "motivo": "SO-DIMM de 8 GB a 2666 MHz, casi a precio de mercado y de marca poco conocida; estado sin detallar."},
+  {"ref": "5c8a63982a5d", "nota": 4, "motivo": "El título dice DIMM de sobremesa y la descripción SO-DIMM; 2666 MHz y casi a precio de mercado."},
+  {"ref": "c95e92ea04b8", "nota": 6, "motivo": "SK Hynix SO-DIMM de 8 GB a 3200, encaje exacto y probada con Memtest, pero 17% más cara que la mediana."}
 ]
