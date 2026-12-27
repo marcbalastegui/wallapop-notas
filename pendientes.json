@@ -1,5 +1,5 @@
 {
- "generated": 1798375899.9489455,
+ "generated": 1798377116.6138628,
  "ofertas": [
   {
    "ref": "969963bd4b3f",
@@ -11,6 +11,17 @@
    "comparacion": "50% por debajo de la mediana (300 EUR)",
    "descripcion": "Tarjeta averiada, enciende giran los ventiladores y da video cuando no tiene controlador, una vez que instala controlador la imagen se queda en negro",
    "url": "https://es.wallapop.com/item/rtx-3060ti-1338513032"
+  },
+  {
+   "ref": "ca92b25668ab",
+   "watch": "SSD NVMe 1TB",
+   "id": "e657myrv22jo",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD NVMe Samsung 1TB",
+   "precio_eur": 90.0,
+   "comparacion": "33% por debajo de la mediana (135 EUR)",
+   "descripcion": "Unidad de almacenamiento SSD NVMe de 1TB de capacidad.\n\n- Modelo MZ-VLQ1T00.\n- Formato compacto M.2.",
+   "url": "https://es.wallapop.com/item/ssd-nvme-samsung-1tb-1338523500"
   },
   {
    "ref": "9b334c80e8a4",
