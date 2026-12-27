@@ -1,5 +1,5 @@
 {
- "generated": 1798385503.432354,
+ "generated": 1798386702.1334236,
  "ofertas": [
   {
    "ref": "9ef21dedac98",
@@ -11,6 +11,17 @@
    "comparacion": "62% por debajo de la mediana (65 EUR)",
    "descripcion": "Conjunto de tres módulos de memoria RAM para portátil.\n\n- 1 módulo Crucial de 8GB DDR4-2400.\n- 1 módulo Samsung de 8GB DDR4-2400.\n- 1 módulo SK Hynix de 16GB DDR4-2400.",
    "url": "https://es.wallapop.com/item/lote-de-3-memorias-ram-sodimm-1338575413"
+  },
+  {
+   "ref": "1bc0d857cc75",
+   "watch": "SSD NVMe 1TB",
+   "id": "3zl0eg79n8zx",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD Kingston A2000 1TB M.2",
+   "precio_eur": 60.0,
+   "comparacion": "56% por debajo de la mediana (137 EUR)",
+   "descripcion": "Unidad de estado sólido Kingston A2000 con capacidad de 1TB y formato M.2.\n\n- Interfaz NVMe.\n- Modelo SA2000M8/1000G.",
+   "url": "https://es.wallapop.com/item/ssd-kingston-a2000-1tb-m-2-1338579869"
   }
  ]
 }
