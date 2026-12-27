@@ -1,5 +1,5 @@
 {
- "generated": 1798400069.2626898,
+ "generated": 1798401095.1108308,
  "ofertas": [
   {
    "ref": "775e801020ad",
@@ -22,6 +22,17 @@
    "comparacion": "27% por debajo de la mediana (30 EUR)",
    "descripcion": "Memoria RAM de 8GB DDR4, formato SO-DIMM para portátiles. - Frecuencia de 2666MHz. - Módulo de memoria con placa de circuito verde.",
    "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-nanya-1338663391"
+  },
+  {
+   "ref": "13c7ca3bc501",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "pzpd89p24lz3",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM 8GB DDR4 Samsung",
+   "precio_eur": 22.0,
+   "comparacion": "27% por debajo de la mediana (30 EUR)",
+   "descripcion": "Memoria RAM de 8GB DDR4, con diseño compacto y funcional. - Formato SO-DIMM. - Velocidad de 2400T.",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-samsung-1338664198"
   },
   {
    "ref": "49a150e5efce",
@@ -66,6 +77,17 @@
    "comparacion": "20% por debajo de la mediana (30 EUR)",
    "descripcion": "Memoria RAM de 8GB DDR4, formato SO-DIMM para portátiles. - Frecuencia de 2666MHz. - Modelo 1Rx8 PC4-2666V.",
    "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-kingston-1338663911"
+  },
+  {
+   "ref": "6a9758bc0d66",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "v6gom4lvkmje",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM 8GB DDR4 2933 SK Hynix",
+   "precio_eur": 35.0,
+   "comparacion": "17% por encima de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM de 8GB DDR4 con una velocidad de 2933 MHz.\n\n- Formato SO-DIMM.\n- Componente de alta densidad para equipos portátiles.",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-2933-sk-hynix-1338667440"
   }
  ]
 }
