@@ -1,13 +1,37 @@
 [
-  {"ref": "f3b69a456fa9", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
-  {"ref": "775e801020ad", "nota": 9, "motivo": "Micron NVMe Gen4 2280 de 1 TB, sin uso según el vendedor y a mitad de precio; tan barato que conviene pedir captura de la salud."},
-  {"ref": "9808bf4dd198", "nota": 5, "motivo": "Nanya SO-DIMM de 8 GB, 27% más barata, pero a 2666 MHz y sin indicar el estado."},
-  {"ref": "13c7ca3bc501", "nota": 4, "motivo": "Samsung SO-DIMM de 8 GB, barata, pero a 2400 MHz, muy por debajo de los 3200 ideales."},
-  {"ref": "25cb8215a121", "nota": 6, "motivo": "Crucial Ballistix SO-DIMM, un solo módulo de 16 GB y 25% más barata, pero a 2666 MHz y sin indicar el estado."},
-  {"ref": "49a150e5efce", "nota": 8, "motivo": "SK Hynix SO-DIMM de 16 GB a 3200, encaje exacto y 23% más barata; solo envío y estado sin detallar."},
-  {"ref": "3aa74885fd10", "nota": 2, "motivo": "Es un kit de 2x8 GB a 2666 MHz, no un módulo único de 16 GB."},
-  {"ref": "e91146d69603", "nota": 7, "motivo": "Micron para portátil de 8 GB a 3200, encaje exacto y 20% más barata; estado sin detallar."},
-  {"ref": "ef58f159e834", "nota": 5, "motivo": "Kingston SO-DIMM de 8 GB, 20% más barata, pero a 2666 MHz y sin indicar el estado."},
-  {"ref": "821df6955491", "nota": 6, "motivo": "Samsung para portátil de 8 GB a 3200, encaje exacto, pero a precio de mercado y sin indicar el estado."},
-  {"ref": "6a9758bc0d66", "nota": 4, "motivo": "SK Hynix SO-DIMM de 8 GB a 2933 MHz, sirve, pero cuesta un 17% más que la mediana."}
+  {
+    "ref": "beea70ea0afb",
+    "nota": 1,
+    "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
+  },
+  {
+    "ref": "4cbe67bdd572",
+    "nota": 1,
+    "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
+  },
+  {
+    "ref": "3a64f837ca20",
+    "nota": 5,
+    "motivo": "SO-DIMM de 8 GB probado y 43% más barato, pero a 2400 MHz, lejos de los 3200 ideales"
+  },
+  {
+    "ref": "8dc039cadcd9",
+    "nota": 7,
+    "motivo": "SO-DIMM de 16 GB a 3200, encaje exacto y 23% más barato; sin marca ni estado indicados"
+  },
+  {
+    "ref": "c60da2b9143f",
+    "nota": 8,
+    "motivo": "ADATA de portátil, 16 GB a 3200, encaje exacto y 23% más barata; estado sin detallar"
+  },
+  {
+    "ref": "4a5f2a3f358b",
+    "nota": 8,
+    "motivo": "SK hynix SO-DIMM de 8 GB a 3200, encaje exacto, probada y funcionando; 17% más barata"
+  },
+  {
+    "ref": "a78b715d208d",
+    "nota": 3,
+    "motivo": "Lote de dos módulos de 8 GB cuando busca uno, y a solo 2133 MHz; 40 € en total"
+  }
 ]
