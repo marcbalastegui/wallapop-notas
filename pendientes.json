@@ -1,5 +1,5 @@
 {
- "generated": 1798389097.1944563,
+ "generated": 1798391498.3075604,
  "ofertas": [
   {
    "ref": "9ef21dedac98",
@@ -33,6 +33,17 @@
    "comparacion": "17% por debajo de la mediana (30 EUR)",
    "descripcion": "Módulo de memoria RAM para portátil SK hynix de 8GB DDR4 a 3200MHz (PC4-3200AA, 1Rx16). Modelo HMA81GS6DJR8N-XN. Probada y funcionando perfectamente.",
    "url": "https://es.wallapop.com/item/memoria-ram-nanya-8gb-ddr4-3200mhz-so-dimm-1338591962"
+  },
+  {
+   "ref": "f5c265c6880f",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "9jd8d79x0n6k",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM DDR4 8GB para Portátil",
+   "precio_eur": 30.0,
+   "comparacion": "0% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 de 8GB diseñado para ordenadores portátiles.\n\n- Velocidad de 3200MHz.\n- Formato SO-DIMM.",
+   "url": "https://es.wallapop.com/item/memoria-ram-ddr4-8gb-para-portatil-1338606560"
   }
  ]
 }
