@@ -1,82 +1,27 @@
 {
- "generated": 1798409899.6157293,
+ "generated": 1798413109.5068295,
  "ofertas": [
   {
-   "ref": "beea70ea0afb",
+   "ref": "ac17754aed70",
    "watch": "RAM DIMM DDR4 16GB (PC)",
-   "id": "8z85vgvqqrz3",
+   "id": "ejkp292wg1zx",
    "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
-   "titulo": "MEMORIA RAM DDR4 G.SKILL TRIDENT Z 16 GB 2400 MHz",
-   "precio_eur": 30.0,
-   "comparacion": "67% por debajo de la mediana (90 EUR)",
-   "descripcion": "Modulo de memoria RAM de la marca G.SKILL modelo TRIDENT Z de 16 GB (1X16) DDR4 a 2400 MHz.\n\nNumero de Serie: F4-2400C15Q-64GTZR.\n\nEl módulo funciona pero a sido sometido a un test de memtest86 y da errores, desconozco el motivo por eso su precio,para alguien que sepa arreglar-la.\n\nLo entrego tal cual se ven en las imágenes.\n\nHago entrega en mano o envío.\n\nCualquier duda escribirme.\n\ntags: gaming piezas componentes ordenador pc juegos memoria ram 3200 frecuencia kingston crucial samsung corsair gskill AMD Ryzen 5 5790 9950 9900 7900 7950 5800 X3D Intel 19 17 15 13 14900 14700 13900 13700 12900 12700 11600 10600 9900 K RAM DDR4 ",
-   "url": "https://es.wallapop.com/item/memoria-ram-ddr4-g-skill-trident-z-16-gb-2400-mhz-1338716770"
-  },
-  {
-   "ref": "4cbe67bdd572",
-   "watch": "RAM DIMM DDR4 16GB (PC)",
-   "id": "3zl0egvqw4zx",
-   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
-   "titulo": "Memoria RAM 16GB DDR4 2666MHz Intecko",
-   "precio_eur": 32.0,
-   "comparacion": "64% por debajo de la mediana (90 EUR)",
-   "descripcion": "Módulo de memoria RAM de 16GB con una velocidad de 2666MHz.\n\n- Tecnología DDR4.\n- Formato DIMM.\n- Se entrega en su blíster protector original.",
-   "url": "https://es.wallapop.com/item/memoria-ram-16gb-ddr4-2666mhz-intecko-1338700993"
-  },
-  {
-   "ref": "3a64f837ca20",
-   "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "wzv29yxyd7jl",
-   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM 8GB DDR4 SODIMM 2400MT",
-   "precio_eur": 17.0,
-   "comparacion": "43% por debajo de la mediana (30 EUR)",
-   "descripcion": "Módulo de memoria RAM de 8GB con formato SODIMM para portátiles\n DDR4.\nVelocidad de 2400MT/s.\nProducto probado y funcional",
-   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-sodimm-2400mt-1338703817"
-  },
-  {
-   "ref": "8dc039cadcd9",
-   "watch": "RAM SO-DIMM DDR4 16GB",
-   "id": "ejkp24g0e9zx",
-   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM Portátil 16GB DDR4 3200MHz",
-   "precio_eur": 50.0,
-   "comparacion": "23% por debajo de la mediana (65 EUR)",
-   "descripcion": "Módulo de memoria RAM para ordenador portátil, con formato compacto y contactos dorados.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
-   "url": "https://es.wallapop.com/item/memoria-ram-portatil-16gb-ddr4-3200mhz-1338696771"
-  },
-  {
-   "ref": "c60da2b9143f",
-   "watch": "RAM SO-DIMM DDR4 16GB",
-   "id": "x6qvly51oqjy",
-   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM Portátil ADATA 16GB DDR4 3200",
-   "precio_eur": 50.0,
-   "comparacion": "23% por debajo de la mediana (65 EUR)",
-   "descripcion": "Módulo de memoria RAM para portátil de la marca ADATA, con formato compacto.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
-   "url": "https://es.wallapop.com/item/memoria-ram-portatil-adata-16gb-ddr4-3200-1338696342"
-  },
-  {
-   "ref": "4a5f2a3f358b",
-   "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "v6gom4871mje",
-   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM SK hynix 8GB DDR4 3200MHz SO-DIMM",
+   "titulo": "Memoria RAM G.Skill Ripjaws V 16GB",
    "precio_eur": 25.0,
-   "comparacion": "17% por debajo de la mediana (30 EUR)",
-   "descripcion": "Módulo de memoria RAM para portátil SK hynix de 8GB DDR4 a 3200MHz (PC4-3200AA, 1Rx16). Modelo HMA81GS6DJR8N-XN. Probada y funcionando perfectamente.",
-   "url": "https://es.wallapop.com/item/memoria-ram-sk-hynix-8gb-ddr4-3200mhz-so-dimm-1338707016"
+   "comparacion": "71% por debajo de la mediana (88 EUR)",
+   "descripcion": "Módulos de memoria RAM G.Skill Ripjaws V con un diseño estilizado en color rojo.\n\n- Kit de 2 unidades.\n- Capacidad total de 16GB.\n- Tecnología DDR4. \nNo se sabe si funciona",
+   "url": "https://es.wallapop.com/item/memoria-ram-g-skill-ripjaws-v-16gb-1338723623"
   },
   {
-   "ref": "a78b715d208d",
-   "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "nzxrd53d37z2",
-   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "2 Módulos RAM SO-DIMM G.Skill 8GB DDR4",
-   "precio_eur": 40.0,
-   "comparacion": "33% por encima de la mediana (30 EUR)",
-   "descripcion": "Dos módulos de memoria RAM SO-DIMM de la marca G.Skill, modelo Ripjaws DDR4.\n\n- Capacidad de 8GB por módulo.\n- Velocidad de 2133 MHz.\n- Latencia CL15-15-15-36.",
-   "url": "https://es.wallapop.com/item/2-modulos-ram-so-dimm-g-skill-8gb-ddr4-1338702906"
+   "ref": "8659bd7f2718",
+   "watch": "RAM DIMM DDR4 16GB (PC)",
+   "id": "vjr4y9yg546k",
+   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
+   "titulo": "Memoria RAM Crucial Ballistix 16GB DDR4",
+   "precio_eur": 50.0,
+   "comparacion": "44% por debajo de la mediana (90 EUR)",
+   "descripcion": "Módulo de memoria RAM Crucial Ballistix \n16GB. CL16.\nSe uso menos de 6 meses",
+   "url": "https://es.wallapop.com/item/memoria-ram-crucial-ballistix-16gb-ddr4-1338726943"
   }
  ]
 }
