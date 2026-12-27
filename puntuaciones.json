@@ -1,9 +1,8 @@
 [
-  {"ref": "969963bd4b3f", "nota": 1, "motivo": "Averiada: la imagen se queda en negro al instalar el controlador; no sirve aunque cueste la mitad."},
-  {"ref": "aeb417c8527f", "nota": 4, "motivo": "Samsung SO-DIMM de 8 GB a mitad de precio, pero a 2400 MHz y solo en mano, sin saber dónde."},
-  {"ref": "ca92b25668ab", "nota": 6, "motivo": "Samsung NVMe de 1 TB, 33% más barato, pero Gen3 y sin indicar salud ni horas; pide captura del estado."},
-  {"ref": "9b334c80e8a4", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
-  {"ref": "84090f715acc", "nota": 1, "motivo": "Es una RTX 2070 de 8 GB, no la RTX 3060 de 12 GB que buscas."},
-  {"ref": "8e92a3622ae7", "nota": 8, "motivo": "SK Hynix SO-DIMM de 8 GB a 3200, encaje exacto y 17% más barata; estado sin detallar."},
-  {"ref": "b9c67886bfac", "nota": 6, "motivo": "Micron SO-DIMM de 8 GB a 3200, encaje exacto, impecable y con envío, pero a precio de mercado."}
+  {"ref": "9ef21dedac98", "nota": 4, "motivo": "Lote de tres por 25 €: incluye un SK Hynix de 16 GB que sirve, pero todo va a 2400 MHz."},
+  {"ref": "1bc0d857cc75", "nota": 7, "motivo": "Kingston A2000 NVMe de 1 TB, 56% más barato; Gen3 y precio sospechosamente bajo, pide captura de la salud."},
+  {"ref": "8022345c6c3e", "nota": 8, "motivo": "Samsung SO-DIMM de 16 GB a 3200, encaje exacto y 23% más barata; estado sin detallar."},
+  {"ref": "3c839c3a8a1a", "nota": 2, "motivo": "Es un kit de 2x8 GB, no un módulo de 16 GB, y se entrega en mano en Valencia."},
+  {"ref": "416852bf521b", "nota": 7, "motivo": "SO-DIMM de 8 GB a 3200, probada y 17% más barata; el título dice Nanya y la descripción SK Hynix."},
+  {"ref": "f5c265c6880f", "nota": 5, "motivo": "SO-DIMM de 8 GB a 3200, encaja, pero a precio de mercado y sin marca, modelo ni estado."}
 ]
