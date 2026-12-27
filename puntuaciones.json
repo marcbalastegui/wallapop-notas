@@ -1,10 +1,9 @@
 [
-  {"ref": "a1934b71ce4a", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
-  {"ref": "ccc4fbfe3519", "nota": 8, "motivo": "Samsung NVMe de 1 TB con 98% de salud, 43% más barato; es Gen3 y sin envío, falta saber dónde se entrega."},
-  {"ref": "604fc9666475", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
-  {"ref": "6486f09cc573", "nota": 7, "motivo": "Samsung NVMe de 1 TB con 99% de salud y buen precio, pero Gen3, sin envío y hay otro casi igual por 80 €."},
-  {"ref": "7e718a722e9b", "nota": 8, "motivo": "Lexar EQ790 de 1 TB Gen4 en formato 2280, nuevo y con caja; 105 € es buen precio."},
-  {"ref": "0aca2146a16b", "nota": 3, "motivo": "Samsung SO-DIMM 3200, 23% más barata, pero es un kit 2x8 GB y buscas un solo módulo de 16 GB."},
-  {"ref": "8dce9272cc21", "nota": 5, "motivo": "Ramaxel SO-DIMM de 8 GB probada y en muy buen estado, pero a 2666 MHz y a precio de mercado."},
-  {"ref": "ef49a9750503", "nota": 4, "motivo": "SO-DIMM de 8 GB a 2666 MHz, 17% más cara que la mediana y sin indicar marca ni estado."}
+  {"ref": "969963bd4b3f", "nota": 1, "motivo": "Averiada: la imagen se queda en negro al instalar el controlador; no sirve aunque cueste la mitad."},
+  {"ref": "aeb417c8527f", "nota": 4, "motivo": "Samsung SO-DIMM de 8 GB a mitad de precio, pero a 2400 MHz y solo en mano, sin saber dónde."},
+  {"ref": "ca92b25668ab", "nota": 6, "motivo": "Samsung NVMe de 1 TB, 33% más barato, pero Gen3 y sin indicar salud ni horas; pide captura del estado."},
+  {"ref": "9b334c80e8a4", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
+  {"ref": "84090f715acc", "nota": 1, "motivo": "Es una RTX 2070 de 8 GB, no la RTX 3060 de 12 GB que buscas."},
+  {"ref": "8e92a3622ae7", "nota": 8, "motivo": "SK Hynix SO-DIMM de 8 GB a 3200, encaje exacto y 17% más barata; estado sin detallar."},
+  {"ref": "b9c67886bfac", "nota": 6, "motivo": "Micron SO-DIMM de 8 GB a 3200, encaje exacto, impecable y con envío, pero a precio de mercado."}
 ]
