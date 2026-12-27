@@ -1,6 +1,17 @@
 {
- "generated": 1798374701.1182668,
+ "generated": 1798375899.9489455,
  "ofertas": [
+  {
+   "ref": "969963bd4b3f",
+   "watch": "RTX 3060 Ti 8GB",
+   "id": "qzm7g4p7oozv",
+   "busco": "Tarjeta grafica NVIDIA GeForce RTX 3060 Ti de 8 GB, sola (no un PC completo), funcionando y sin defectos.",
+   "titulo": "Rtx 3060ti",
+   "precio_eur": 150.0,
+   "comparacion": "50% por debajo de la mediana (300 EUR)",
+   "descripcion": "Tarjeta averiada, enciende giran los ventiladores y da video cuando no tiene controlador, una vez que instala controlador la imagen se queda en negro",
+   "url": "https://es.wallapop.com/item/rtx-3060ti-1338513032"
+  },
   {
    "ref": "9b334c80e8a4",
    "watch": "RAM DIMM DDR4 16GB (PC)",
