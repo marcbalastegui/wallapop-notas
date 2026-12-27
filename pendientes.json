@@ -1,5 +1,5 @@
 {
- "generated": 1798408298.2216678,
+ "generated": 1798409503.7545462,
  "ofertas": [
   {
    "ref": "4cbe67bdd572",
@@ -44,6 +44,17 @@
    "comparacion": "23% por debajo de la mediana (65 EUR)",
    "descripcion": "Módulo de memoria RAM para portátil de la marca ADATA, con formato compacto.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
    "url": "https://es.wallapop.com/item/memoria-ram-portatil-adata-16gb-ddr4-3200-1338696342"
+  },
+  {
+   "ref": "4a5f2a3f358b",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "v6gom4871mje",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM SK hynix 8GB DDR4 3200MHz SO-DIMM",
+   "precio_eur": 25.0,
+   "comparacion": "17% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM para portátil SK hynix de 8GB DDR4 a 3200MHz (PC4-3200AA, 1Rx16). Modelo HMA81GS6DJR8N-XN. Probada y funcionando perfectamente.",
+   "url": "https://es.wallapop.com/item/memoria-ram-sk-hynix-8gb-ddr4-3200mhz-so-dimm-1338707016"
   },
   {
    "ref": "a78b715d208d",
