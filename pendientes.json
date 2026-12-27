@@ -1,5 +1,5 @@
 {
- "generated": 1798402360.8278286,
+ "generated": 1798404705.5751646,
  "ofertas": [
   {
    "ref": "f3b69a456fa9",
@@ -44,6 +44,17 @@
    "comparacion": "27% por debajo de la mediana (30 EUR)",
    "descripcion": "Memoria RAM de 8GB DDR4, con diseño compacto y funcional. - Formato SO-DIMM. - Velocidad de 2400T.",
    "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-samsung-1338664198"
+  },
+  {
+   "ref": "25cb8215a121",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "36e89w2q186d",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Crucial Ballistix Sport LT",
+   "precio_eur": 49.0,
+   "comparacion": "25% por debajo de la mediana (65 EUR)",
+   "descripcion": "Módulo de memoria RAM Crucial Ballistix Sport LT.\n\nMarca: Crucial Ballistix Sport LT.\nModelo: BLS16G4S26BFSD.\nCapacidad: 16 GB (1×16 GB).\nVelocidad: DDR4-2666.\nLatencia: CL16.\nFormato: SO-DIMM para portátiles y mini PC.\nVoltaje: 1,2 V.\nDual Rank. \n\n- Formato compacto para portátiles.",
+   "url": "https://es.wallapop.com/item/memoria-ram-crucial-ballistix-sport-lt-1338688063"
   },
   {
    "ref": "49a150e5efce",
