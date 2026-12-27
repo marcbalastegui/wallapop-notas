@@ -1,4 +1,38 @@
 {
- "generated": 1798405890.4688737,
- "ofertas": []
+ "generated": 1798407095.748298,
+ "ofertas": [
+  {
+   "ref": "4cbe67bdd572",
+   "watch": "RAM DIMM DDR4 16GB (PC)",
+   "id": "3zl0egvqw4zx",
+   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
+   "titulo": "Memoria RAM 16GB DDR4 2666MHz Intecko",
+   "precio_eur": 32.0,
+   "comparacion": "64% por debajo de la mediana (90 EUR)",
+   "descripcion": "Módulo de memoria RAM de 16GB con una velocidad de 2666MHz.\n\n- Tecnología DDR4.\n- Formato DIMM.\n- Se entrega en su blíster protector original.",
+   "url": "https://es.wallapop.com/item/memoria-ram-16gb-ddr4-2666mhz-intecko-1338700993"
+  },
+  {
+   "ref": "8dc039cadcd9",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "ejkp24g0e9zx",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Portátil 16GB DDR4 3200MHz",
+   "precio_eur": 50.0,
+   "comparacion": "23% por debajo de la mediana (65 EUR)",
+   "descripcion": "Módulo de memoria RAM para ordenador portátil, con formato compacto y contactos dorados.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
+   "url": "https://es.wallapop.com/item/memoria-ram-portatil-16gb-ddr4-3200mhz-1338696771"
+  },
+  {
+   "ref": "c60da2b9143f",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "x6qvly51oqjy",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Portátil ADATA 16GB DDR4 3200",
+   "precio_eur": 50.0,
+   "comparacion": "23% por debajo de la mediana (65 EUR)",
+   "descripcion": "Módulo de memoria RAM para portátil de la marca ADATA, con formato compacto.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
+   "url": "https://es.wallapop.com/item/memoria-ram-portatil-adata-16gb-ddr4-3200-1338696342"
+  }
+ ]
 }
