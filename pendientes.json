@@ -1,5 +1,5 @@
 {
- "generated": 1798407095.748298,
+ "generated": 1798408298.2216678,
  "ofertas": [
   {
    "ref": "4cbe67bdd572",
@@ -11,6 +11,17 @@
    "comparacion": "64% por debajo de la mediana (90 EUR)",
    "descripcion": "Módulo de memoria RAM de 16GB con una velocidad de 2666MHz.\n\n- Tecnología DDR4.\n- Formato DIMM.\n- Se entrega en su blíster protector original.",
    "url": "https://es.wallapop.com/item/memoria-ram-16gb-ddr4-2666mhz-intecko-1338700993"
+  },
+  {
+   "ref": "3a64f837ca20",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "wzv29yxyd7jl",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM 8GB DDR4 SODIMM 2400MT",
+   "precio_eur": 17.0,
+   "comparacion": "43% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM de 8GB con formato SODIMM para portátiles\n DDR4.\nVelocidad de 2400MT/s.\nProducto probado y funcional",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-sodimm-2400mt-1338703817"
   },
   {
    "ref": "8dc039cadcd9",
@@ -33,6 +44,17 @@
    "comparacion": "23% por debajo de la mediana (65 EUR)",
    "descripcion": "Módulo de memoria RAM para portátil de la marca ADATA, con formato compacto.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 3200MHz.",
    "url": "https://es.wallapop.com/item/memoria-ram-portatil-adata-16gb-ddr4-3200-1338696342"
+  },
+  {
+   "ref": "a78b715d208d",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "nzxrd53d37z2",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "2 Módulos RAM SO-DIMM G.Skill 8GB DDR4",
+   "precio_eur": 40.0,
+   "comparacion": "33% por encima de la mediana (30 EUR)",
+   "descripcion": "Dos módulos de memoria RAM SO-DIMM de la marca G.Skill, modelo Ripjaws DDR4.\n\n- Capacidad de 8GB por módulo.\n- Velocidad de 2133 MHz.\n- Latencia CL15-15-15-36.",
+   "url": "https://es.wallapop.com/item/2-modulos-ram-so-dimm-g-skill-8gb-ddr4-1338702906"
   }
  ]
 }
