@@ -1,13 +1,10 @@
 [
-  {"ref": "5c35e92adcb5", "nota": 2, "motivo": "Es de 8 GB y buscas 16 GB; además va a 2666 MHz, aunque 20 € es barato para uno de 8 GB."},
-  {"ref": "61885b17262f", "nota": 1, "motivo": "Es de 8 GB y buscas 16 GB; además solo va a 2400 MHz."},
-  {"ref": "6024513f686e", "nota": 8, "motivo": "Kingston NV2 de 1 TB Gen4 a 85 €, encaje y muy buen precio; tiene 6 unidades y no indica estado ni salud."},
-  {"ref": "39f703646204", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
-  {"ref": "cac0fa9a886f", "nota": 5, "motivo": "HyperX SO-DIMM de 8 GB, 27% más barata, pero a 2400 MHz y sin detallar el estado."},
-  {"ref": "4779aea92583", "nota": 3, "motivo": "SK hynix SO-DIMM 3200 en buen estado, pero es un kit 2x8 GB y buscas un solo módulo de 16 GB."},
-  {"ref": "5aa2cd481e54", "nota": 3, "motivo": "Kingston SO-DIMM 3200, pero es un kit 2x8 GB y no un módulo de 16 GB; estado sin detallar."},
-  {"ref": "15555f817545", "nota": 4, "motivo": "Samsung SO-DIMM de 8 GB, solo 13% más barata y a 2400 MHz; estado sin detallar."},
-  {"ref": "38af1a165dbe", "nota": 5, "motivo": "SO-DIMM de 8 GB a 2666 MHz, casi a precio de mercado y de marca poco conocida; estado sin detallar."},
-  {"ref": "5c8a63982a5d", "nota": 4, "motivo": "El título dice DIMM de sobremesa y la descripción SO-DIMM; 2666 MHz y casi a precio de mercado."},
-  {"ref": "c95e92ea04b8", "nota": 6, "motivo": "SK Hynix SO-DIMM de 8 GB a 3200, encaje exacto y probada con Memtest, pero 17% más cara que la mediana."}
+  {"ref": "a1934b71ce4a", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
+  {"ref": "ccc4fbfe3519", "nota": 8, "motivo": "Samsung NVMe de 1 TB con 98% de salud, 43% más barato; es Gen3 y sin envío, falta saber dónde se entrega."},
+  {"ref": "604fc9666475", "nota": 1, "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"},
+  {"ref": "6486f09cc573", "nota": 7, "motivo": "Samsung NVMe de 1 TB con 99% de salud y buen precio, pero Gen3, sin envío y hay otro casi igual por 80 €."},
+  {"ref": "7e718a722e9b", "nota": 8, "motivo": "Lexar EQ790 de 1 TB Gen4 en formato 2280, nuevo y con caja; 105 € es buen precio."},
+  {"ref": "0aca2146a16b", "nota": 3, "motivo": "Samsung SO-DIMM 3200, 23% más barata, pero es un kit 2x8 GB y buscas un solo módulo de 16 GB."},
+  {"ref": "8dce9272cc21", "nota": 5, "motivo": "Ramaxel SO-DIMM de 8 GB probada y en muy buen estado, pero a 2666 MHz y a precio de mercado."},
+  {"ref": "ef49a9750503", "nota": 4, "motivo": "SO-DIMM de 8 GB a 2666 MHz, 17% más cara que la mediana y sin indicar marca ni estado."}
 ]
