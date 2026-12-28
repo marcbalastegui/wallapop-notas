@@ -1,37 +1,12 @@
 [
   {
-    "ref": "beea70ea0afb",
+    "ref": "ac17754aed70",
     "nota": 1,
     "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
   },
   {
-    "ref": "4cbe67bdd572",
+    "ref": "8659bd7f2718",
     "nota": 1,
     "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
-  },
-  {
-    "ref": "3a64f837ca20",
-    "nota": 5,
-    "motivo": "SO-DIMM de 8 GB probado y 43% más barato, pero a 2400 MHz, lejos de los 3200 ideales"
-  },
-  {
-    "ref": "8dc039cadcd9",
-    "nota": 7,
-    "motivo": "SO-DIMM de 16 GB a 3200, encaje exacto y 23% más barato; sin marca ni estado indicados"
-  },
-  {
-    "ref": "c60da2b9143f",
-    "nota": 8,
-    "motivo": "ADATA de portátil, 16 GB a 3200, encaje exacto y 23% más barata; estado sin detallar"
-  },
-  {
-    "ref": "4a5f2a3f358b",
-    "nota": 8,
-    "motivo": "SK hynix SO-DIMM de 8 GB a 3200, encaje exacto, probada y funcionando; 17% más barata"
-  },
-  {
-    "ref": "a78b715d208d",
-    "nota": 3,
-    "motivo": "Lote de dos módulos de 8 GB cuando busca uno, y a solo 2133 MHz; 40 € en total"
   }
 ]
