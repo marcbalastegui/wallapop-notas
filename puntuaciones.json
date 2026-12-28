@@ -1,27 +1,17 @@
 [
   {
-    "ref": "67e688551c40",
-    "nota": 1,
-    "motivo": "Son dos módulos de 4 GB a 2400 MHz, no uno de 16 GB; no es lo que busca"
-  },
-  {
-    "ref": "d83bbee466bf",
-    "nota": 4,
-    "motivo": "1 TB NVMe y 42% más barato, pero lento, con disipador que no cabe en el portátil y sin datos de salud"
-  },
-  {
-    "ref": "815df5b97088",
+    "ref": "7f46d98fd8c6",
     "nota": 1,
     "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
   },
   {
-    "ref": "864e6821c481",
-    "nota": 4,
-    "motivo": "SK Hynix SO-DIMM 8 GB, 31% más barata, pero a solo 2400 MHz y sin detallar el estado"
+    "ref": "a4499c19a740",
+    "nota": 1,
+    "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
   },
   {
-    "ref": "0c14ffcf3fee",
-    "nota": 4,
-    "motivo": "Kingston SO-DIMM 8 GB en buen estado y con envío, pero a solo 2400 MHz y a precio de mercado"
+    "ref": "2731b058b462",
+    "nota": 2,
+    "motivo": "Kit de 2x8 GB, no un módulo de 16 GB; funciona, pero solo entrega en mano y sin envío"
   }
 ]
