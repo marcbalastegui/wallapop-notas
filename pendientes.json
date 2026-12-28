@@ -1,5 +1,5 @@
 {
- "generated": 1798473147.303449,
+ "generated": 1798475492.4620392,
  "ofertas": [
   {
    "ref": "67e688551c40",
@@ -11,6 +11,39 @@
    "comparacion": "62% por debajo de la mediana (65 EUR)",
    "descripcion": "Dos módulos de memoria RAM DDR4 de 4GB cada uno, con una velocidad de 2400T, compatibles con ordenadores portátiles y Mac.\nVienen de un iMac retina 27\". 1 modulo es de la marca SK Hynix Korea, el otro de MTA China. Los quite para remplazar por 16Gb. \nAveriguar la compatibilidad con su ordenador... \n\n- Formato SO-DIMM.\n- Un módulo marca SK Hynix.\n- Un módulo marca Micron.",
    "url": "https://es.wallapop.com/item/2-modulos-ram-4gb-ddr4-2400t-8gb-total-1338948279"
+  },
+  {
+   "ref": "d83bbee466bf",
+   "watch": "SSD NVMe 1TB",
+   "id": "wzyye71w1ez5",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD NVMe 1TB M2 precio no negociable 2000MB/s",
+   "precio_eur": 80.9,
+   "comparacion": "42% por debajo de la mediana (140 EUR)",
+   "descripcion": "Precio no negociable.\nNVMe M2 1 TB, velocidad máxima 2000 MB/s lectura y 1700 escritura. Ensamblado por XUM (marca inglesa).\nMemorias TLC SK Hynix y controladora SMI.\nRecomendado para almacenamiento, no como disco principal de sistema operativo.\nIncluye disipador.\n\nFormateado: 953 GB, SSD 1 To, 1TB.",
+   "url": "https://es.wallapop.com/item/ssd-nvme-1tb-m2-precio-no-negociable-2000mb-s-1338961944"
+  },
+  {
+   "ref": "815df5b97088",
+   "watch": "RAM DIMM DDR4 16GB (PC)",
+   "id": "vjr4y95ne46k",
+   "busco": "Un solo modulo DIMM (UDIMM) DDR4 de 16 GB para un PC de sobremesa HP Pavilion Gaming TG01, a 2666 MHz o mas (ideal SK Hynix HMA82GU6CJR8N-VK). No sirve SO-DIMM de portatil, kit 2x8, DDR3, DDR5, ECC ni RDIMM. Peor si es de 2133/2400 MHz, si necesita XMP o si lleva disipador alto.",
+   "titulo": "Memoria RAM SK Hynix 16GB DDR4",
+   "precio_eur": 55.0,
+   "comparacion": "39% por debajo de la mediana (90 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 con capacidad de 16GB.\n\n- Velocidad de 2666MHz.\n- Formato DIMM.\n\n1 unidad",
+   "url": "https://es.wallapop.com/item/memoria-ram-sk-hynix-16gb-ddr4-1338963991"
+  },
+  {
+   "ref": "0c14ffcf3fee",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "e657m3ovmgjo",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Kingston 8GB DDR4 2400 SODIMM",
+   "precio_eur": 30.0,
+   "comparacion": "3% por encima de la mediana (29 EUR)",
+   "descripcion": "Vendo módulo de memoria RAM Kingston de 8 GB para portátil, DDR4 a 2400 MHz (PC4-19200), CL17, 1,2 V. Modelo KVR24S17S8/8.\n\nFormato SO-DIMM de 260 pines: vale para portátiles y mini PC con DDR4, no para placas de sobremesa normales.\n\nIdeal para ampliar un portátil y que vaya más fluido. Comprueba antes que tu equipo sea compatible.\n\nUsado y en buen estado, como se ve en la foto. Es un solo módulo.\nEnvío por Wallapop",
+   "url": "https://es.wallapop.com/item/memoria-ram-kingston-8gb-ddr4-2400-sodimm-1338965572"
   }
  ]
 }
