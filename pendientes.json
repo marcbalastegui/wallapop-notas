@@ -1,4 +1,16 @@
 {
- "generated": 1798470703.6184459,
- "ofertas": []
+ "generated": 1798473147.303449,
+ "ofertas": [
+  {
+   "ref": "67e688551c40",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "p615973wx2z5",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "2 Módulos RAM 4GB DDR4 2400T (8GB Total)",
+   "precio_eur": 25.0,
+   "comparacion": "62% por debajo de la mediana (65 EUR)",
+   "descripcion": "Dos módulos de memoria RAM DDR4 de 4GB cada uno, con una velocidad de 2400T, compatibles con ordenadores portátiles y Mac.\nVienen de un iMac retina 27\". 1 modulo es de la marca SK Hynix Korea, el otro de MTA China. Los quite para remplazar por 16Gb. \nAveriguar la compatibilidad con su ordenador... \n\n- Formato SO-DIMM.\n- Un módulo marca SK Hynix.\n- Un módulo marca Micron.",
+   "url": "https://es.wallapop.com/item/2-modulos-ram-4gb-ddr4-2400t-8gb-total-1338948279"
+  }
+ ]
 }
