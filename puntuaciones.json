@@ -1,117 +1,12 @@
 [
   {
-    "ref": "3ce36105fb75",
-    "nota": 1,
-    "motivo": "Intenso NVMe 1 TB vendido como averiado; no sirve por barato que sea"
-  },
-  {
-    "ref": "6f564474ff00",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 33% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "f7f19bb67da1",
-    "nota": 6,
-    "motivo": "PNY CS1030 1 TB Gen3, 29% más barato, pero modesto y sin decir salud, uso ni formato 2280"
-  },
-  {
-    "ref": "4230f3f5fea7",
-    "nota": 7,
-    "motivo": "PowerColor RX 6600 suelta, 27% más barata y buen estado físico; no confirma que funcione ni da pruebas"
-  },
-  {
-    "ref": "b263293619e6",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "483347780d8b",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "7895cc0f45dd",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "4ab72e367207",
-    "nota": 5,
-    "motivo": "Crucial SO-DIMM 8 GB probada, 27% más barata y con envío, pero solo a 2400"
-  },
-  {
-    "ref": "f693c682417a",
-    "nota": 6,
-    "motivo": "Samsung SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "72689613af46",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "ccfa994d6ef3",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "a9324643bef9",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 27% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "48cd37852678",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 25% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "fcbf9470e6ca",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 24% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "ee080998c9a7",
-    "nota": 6,
-    "motivo": "Samsung SO-DIMM 8 GB probada, 24% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "4d2e46067cd8",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 24% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "2ad8c500a1aa",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 23% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "e31a0d009999",
-    "nota": 8,
-    "motivo": "Ramaxel SO-DIMM 16 GB 3200, encaje exacto, probada, con envío y 23% más barata; no llega al 30%"
-  },
-  {
-    "ref": "c04154f67d56",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 23% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "5629c21086a6",
-    "nota": 6,
-    "motivo": "Ramaxel SO-DIMM 8 GB probada, 23% más barata y con envío, pero a 2666 en vez de 3200"
-  },
-  {
-    "ref": "4862be0765dd",
-    "nota": 8,
-    "motivo": "Sabrent Rocket 1 TB 2280, salud 98% y 26 TB escritos, 21% más barato; es Gen3 y no menciona envío"
-  },
-  {
-    "ref": "b8c0a5f43b05",
-    "nota": 1,
-    "motivo": "Marc ya tiene 32 GB en el sobremesa; búsqueda descartada"
-  },
-  {
-    "ref": "79f861e435c2",
+    "ref": "83e60ccd1c97",
     "nota": 3,
-    "motivo": "Micron SO-DIMM 8 GB a 2400, sin estado indicado y con envío solo en Canarias"
+    "motivo": "SO-DIMM 8 GB a solo 2400 MHz, 13% más barata, pero no hace envíos y no detalla el estado"
+  },
+  {
+    "ref": "8d23fa519942",
+    "nota": 5,
+    "motivo": "SO-DIMM Apacer 8 GB compatible, pero a 2666 MHz, a precio de mercado y sin detallar estado"
   }
 ]
