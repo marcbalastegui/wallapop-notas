@@ -1,5 +1,5 @@
 {
- "generated": 1798475492.4620392,
+ "generated": 1798476693.5322957,
  "ofertas": [
   {
    "ref": "67e688551c40",
@@ -33,6 +33,17 @@
    "comparacion": "39% por debajo de la mediana (90 EUR)",
    "descripcion": "Módulo de memoria RAM DDR4 con capacidad de 16GB.\n\n- Velocidad de 2666MHz.\n- Formato DIMM.\n\n1 unidad",
    "url": "https://es.wallapop.com/item/memoria-ram-sk-hynix-16gb-ddr4-1338963991"
+  },
+  {
+   "ref": "864e6821c481",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "ejkp29o52yzx",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM DDR4 8GB SK Hynix",
+   "precio_eur": 20.0,
+   "comparacion": "31% por debajo de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 con 8GB de capacidad.\n\n- Formato compacto.\n- Compatible con placas base SO-DIMM para portátiles.\n- Velocidad 2400T",
+   "url": "https://es.wallapop.com/item/memoria-ram-ddr4-8gb-sk-hynix-1338970195"
   },
   {
    "ref": "0c14ffcf3fee",
