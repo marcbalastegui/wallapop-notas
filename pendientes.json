@@ -1,49 +1,16 @@
 {
- "generated": 1798577481.1000676,
+ "generated": 1798582288.4815876,
  "ofertas": [
   {
-   "ref": "6138b3532f0e",
-   "watch": "SSD NVMe 1TB",
-   "id": "x6qvldg37yjy",
-   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
-   "titulo": "SSD NVMe Micron 1TB M.2 2280",
-   "precio_eur": 70.0,
-   "comparacion": "47% por debajo de la mediana (132 EUR)",
-   "descripcion": "Unidad de almacenamiento SSD NVMe de 1TB con formato M.2 2280.\n\n- Modelo MTFDHBA1T0QDN.\n- Interfaz PCIe Gen3 x4.",
-   "url": "https://es.wallapop.com/item/ssd-nvme-micron-1tb-m-2-2280-1339292618"
-  },
-  {
-   "ref": "331c652faaf7",
+   "ref": "850ebd466b2e",
    "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "8j3pve3og169",
+   "id": "8j3pv4mqk169",
    "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM Kingston 8GB DDR4",
-   "precio_eur": 20.0,
-   "comparacion": "31% por debajo de la mediana (29 EUR)",
-   "descripcion": "Módulo de memoria RAM Kingston de 8GB, formato SO-DIMM para portátiles.\n\n- Tecnología DDR4.\n- Velocidad de 3200MHz.\n- 1.2 V\n\nDe 2021. Funciona perfectamente.\nLa he cambiado por ampliación del ordenador",
-   "url": "https://es.wallapop.com/item/memoria-ram-kingston-8gb-ddr4-1339373082"
-  },
-  {
-   "ref": "dd321cbffbc6",
-   "watch": "RAM SO-DIMM DDR4 16GB",
-   "id": "xzoxkre7y7z9",
-   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Kit Memoria RAM 16GB (2x8GB) SK Hynix",
-   "precio_eur": 50.0,
-   "comparacion": "20% por debajo de la mediana (62 EUR)",
-   "descripcion": "Kit de memoria RAM compuesto por dos módulos de 8GB cada uno, totalizando 16GB.\n\n- Tipo: DDR4 SODIMM.\n- Velocidad: 2400MHz.\n- Funcionan perfectamente.\n- Tienen muy poco uso.\n- Incluye estuche protector.",
-   "url": "https://es.wallapop.com/item/kit-memoria-ram-16gb-2x8gb-sk-hynix-1339371609"
-  },
-  {
-   "ref": "96f39bed63fe",
-   "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "x6qvldrxlejy",
-   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM SODIMM 8GB DDR4 SK Hynix",
-   "precio_eur": 30.0,
-   "comparacion": "3% por encima de la mediana (29 EUR)",
-   "descripcion": "Módulo de memoria RAM SODIMM de 8GB DDR4, con formato compacto para portátiles.\n\n- Velocidad 2400T.\n- funciona perfectamente\n- las vendo porque he comprado otras de mayor capacidad",
-   "url": "https://es.wallapop.com/item/memoria-ram-sodimm-8gb-ddr4-sk-hynix-1339371090"
+   "titulo": "Memoria RAM 8GB DDR4 SODIMM Ramaxel",
+   "precio_eur": 25.0,
+   "comparacion": "14% por debajo de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM de 8GB DDR4 SODIMM, diseñado para portátiles.\n\n- Formato compacto.\n- Velocidad PC4-2666V.",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-sodimm-ramaxel-1339404810"
   }
  ]
 }
