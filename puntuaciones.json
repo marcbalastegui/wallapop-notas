@@ -1,42 +1,92 @@
 [
   {
-    "ref": "dd93e5da11e8",
+    "ref": "8e16e17690ce",
+    "nota": 3,
+    "motivo": "Kit de 2x8 GB a 3200, no un módulo de 16 GB, aunque sale un 44% más barato"
+  },
+  {
+    "ref": "02ac954947d5",
+    "nota": 8,
+    "motivo": "Puskill SO-DIMM 16 GB 3200, encaje exacto y 36% más barata; marca económica y estado sin detallar"
+  },
+  {
+    "ref": "09e58372aceb",
+    "nota": 7,
+    "motivo": "WD SN730 1 TB 2280, 32% más barato con caja USB; salud sin porcentaje y solo entrega en mano"
+  },
+  {
+    "ref": "21aab3dc60ba",
+    "nota": 8,
+    "motivo": "Micron SO-DIMM 8 GB 3200, encaje exacto y 31% más barata; estado sin detallar"
+  },
+  {
+    "ref": "c7cc28b61e1d",
     "nota": 5,
-    "motivo": "Samsung SO-DIMM 8 GB suelto y 72% más barato, pero a 2400 MHz y sin detallar el estado"
+    "motivo": "Kingston SO-DIMM 8 GB testeada y 31% más barata, pero a 2400 MHz se queda lenta"
   },
   {
-    "ref": "c4f18d2a260d",
-    "nota": 3,
-    "motivo": "Kit Ramaxel 2x8 GB a 3200, no es un módulo único de 16 GB; barato, pero no es lo que buscas"
+    "ref": "ca2277a0c13a",
+    "nota": 9,
+    "motivo": "Zotac RTX 3060 12 GB con caja, prueba 3DMark y envío; 27% más barata, no llega al 30%"
   },
   {
-    "ref": "bee3612b7913",
+    "ref": "511930906cd5",
     "nota": 2,
-    "motivo": "Kit Samsung 2x8 GB en vez de un módulo de 16 GB, y además a 2400 MHz"
+    "motivo": "Kit de 2x8 GB a 2666, no un módulo de 16 GB, y se vende junto"
   },
   {
-    "ref": "b76f91566d76",
+    "ref": "28d88ebc8268",
+    "nota": 8,
+    "motivo": "SO-DIMM 16 GB 3200, encaje exacto y 22% más barata; faltan marca y estado"
+  },
+  {
+    "ref": "2194b95731b9",
     "nota": 7,
-    "motivo": "PNY CS1030 1 TB NVMe con caja, 29% más barato; es Gen3 básico y falta saber salud y uso"
+    "motivo": "Crucial P1 1 TB NVMe 2280, 21% más barato; Gen3 y sin datos de salud ni uso"
   },
   {
-    "ref": "59aac7a3a2e6",
+    "ref": "15da330adf4f",
     "nota": 2,
-    "motivo": "Kit Samsung 2x8 GB a 2933, no es un módulo de 16 GB y no detalla el estado"
+    "motivo": "Kit de 2x8 GB a 2666, no un módulo de 16 GB, y sin marca indicada"
   },
   {
-    "ref": "ba4b36484cf9",
+    "ref": "f94fec2581ca",
+    "nota": 8,
+    "motivo": "Samsung para portátil de 16 GB a 3200, encaje exacto y 21% más barata; estado sin detallar"
+  },
+  {
+    "ref": "b751738e1f24",
+    "nota": 4,
+    "motivo": "Crucial SO-DIMM 16 GB, 19% más barata, pero solo va a 2400 MHz y no detalla el estado"
+  },
+  {
+    "ref": "e172a79be989",
+    "nota": 5,
+    "motivo": "Samsung SO-DIMM 8 GB, 14% más barata; pone 2566, seguramente 2666, y no detalla el estado"
+  },
+  {
+    "ref": "8120648d5e16",
+    "nota": 4,
+    "motivo": "Samsung SO-DIMM 8 GB en buen estado y 13% más barata, pero solo va a 2400 MHz"
+  },
+  {
+    "ref": "24e03c379af7",
     "nota": 3,
-    "motivo": "Kit Micron 2x8 GB a 3200, funciona y con envío, pero no es un módulo único de 16 GB"
+    "motivo": "SO-DIMM 8 GB a solo 2133 MHz, a precio de mercado y sin marca ni estado"
   },
   {
-    "ref": "74a17c140b40",
-    "nota": 6,
-    "motivo": "Módulo único SO-DIMM de 16 GB, pero a 2666 MHz, solo 15% más barato y sin detallar estado"
+    "ref": "4f2ea9d083a5",
+    "nota": 5,
+    "motivo": "Micron SO-DIMM 8 GB a 2666 MHz, a precio de mercado y con estado sin detallar"
   },
   {
-    "ref": "94ee5ae509ae",
-    "nota": 7,
-    "motivo": "ADATA SO-DIMM 8 GB 3200, encaje exacto y retirada de un portátil nuevo; solo 14% más barata"
+    "ref": "46d2eeeed6ce",
+    "nota": 4,
+    "motivo": "Cinco módulos SO-DIMM de 8 GB a 30 EUR cada uno; no dice la velocidad y no es barato"
+  },
+  {
+    "ref": "cebf965c9efd",
+    "nota": 1,
+    "motivo": "HyperX DIMM de sobremesa, no sirve para el portátil, y además un 38% más cara"
   }
 ]
