@@ -1,6 +1,17 @@
 {
- "generated": 1798575079.0100098,
+ "generated": 1798577481.1000676,
  "ofertas": [
+  {
+   "ref": "6138b3532f0e",
+   "watch": "SSD NVMe 1TB",
+   "id": "x6qvldg37yjy",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD NVMe Micron 1TB M.2 2280",
+   "precio_eur": 70.0,
+   "comparacion": "47% por debajo de la mediana (132 EUR)",
+   "descripcion": "Unidad de almacenamiento SSD NVMe de 1TB con formato M.2 2280.\n\n- Modelo MTFDHBA1T0QDN.\n- Interfaz PCIe Gen3 x4.",
+   "url": "https://es.wallapop.com/item/ssd-nvme-micron-1tb-m-2-2280-1339292618"
+  },
   {
    "ref": "331c652faaf7",
    "watch": "RAM SO-DIMM DDR4 8GB",
