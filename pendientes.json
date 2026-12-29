@@ -1,5 +1,5 @@
 {
- "generated": 1798571481.8116722,
+ "generated": 1798573886.9579513,
  "ofertas": [
   {
    "ref": "8e16e17690ce",
@@ -121,6 +121,17 @@
    "comparacion": "21% por debajo de la mediana (63 EUR)",
    "descripcion": "Módulo de memoria RAM para ordenador portátil, con un diseño compacto y funcional.\n\n- Capacidad de 16GB.\n- Tipo DDR4.\n- Velocidad de 3200MHz.",
    "url": "https://es.wallapop.com/item/memoria-ram-portatil-samsung-16gb-ddr4-1339283660"
+  },
+  {
+   "ref": "b751738e1f24",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "mznw489l40zn",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Portátil 16GB DDR4 2400 Crucial",
+   "precio_eur": 50.0,
+   "comparacion": "19% por debajo de la mediana (62 EUR)",
+   "descripcion": "Módulo de memoria RAM para ordenador portátil, con formato SODIMM.\n\n- Capacidad de 16GB.\n- Tecnología DDR4.\n- Velocidad de 2400 MHz.",
+   "url": "https://es.wallapop.com/item/memoria-ram-portatil-16gb-ddr4-2400-crucial-1339367049"
   },
   {
    "ref": "e172a79be989",
