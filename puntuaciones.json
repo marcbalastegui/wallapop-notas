@@ -1,22 +1,32 @@
 [
-  {
-    "ref": "6138b3532f0e",
-    "nota": 9,
-    "motivo": "Micron 1 TB NVMe 2280 Gen3, 47% más barato, merece mirarlo ya; faltan salud, uso y envío"
-  },
-  {
-    "ref": "331c652faaf7",
-    "nota": 9,
-    "motivo": "Kingston SO-DIMM 8 GB 3200, encaje exacto, 31% más barata y funciona bien; sin prueba ni envío indicado"
-  },
-  {
-    "ref": "dd321cbffbc6",
-    "nota": 2,
-    "motivo": "Kit de 2x8 GB a 2400, no un módulo de 16 GB, aunque funciona y tiene poco uso"
-  },
-  {
-    "ref": "96f39bed63fe",
-    "nota": 4,
-    "motivo": "SK Hynix SO-DIMM 8 GB que funciona, pero solo va a 2400 MHz y está a precio de mercado"
-  }
+ {
+  "ref": "aaacf79252e3",
+  "nota": 2,
+  "motivo": "Kit de 2x8 GB, no un módulo suelto de 16 GB, aunque sea 3200 y esté 39% más barato"
+ },
+ {
+  "ref": "3c114041ff08",
+  "nota": 8,
+  "motivo": "SK Hynix SO-DIMM 8 GB 3200, encaje exacto y 31% más barata; no dice estado, prueba ni envío"
+ },
+ {
+  "ref": "b3ca791d02cb",
+  "nota": 1,
+  "motivo": "Es una AMD RX 6600, no una RTX 3060 Ti; además rinde menos, aunque el anuncio diga lo contrario"
+ },
+ {
+  "ref": "0264f8b0e93b",
+  "nota": 5,
+  "motivo": "Samsung 1 TB 24% más barato, pero el enlace del anuncio dice 512 GB; confirma capacidad, modelo, 2280 y salud"
+ },
+ {
+  "ref": "35e031be2bf5",
+  "nota": 8,
+  "motivo": "ADATA de portátil 16 GB 3200, encaje exacto y 20% más barata; no dice estado, prueba ni envío"
+ },
+ {
+  "ref": "850ebd466b2e",
+  "nota": 5,
+  "motivo": "Ramaxel SO-DIMM 8 GB, pero a 2666 MHz y solo 14% más barata; estado sin detallar"
+ }
 ]
