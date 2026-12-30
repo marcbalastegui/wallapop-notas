@@ -1,32 +1,12 @@
 [
- {
-  "ref": "aaacf79252e3",
-  "nota": 2,
-  "motivo": "Kit de 2x8 GB, no un módulo suelto de 16 GB, aunque sea 3200 y esté 39% más barato"
- },
- {
-  "ref": "3c114041ff08",
-  "nota": 8,
-  "motivo": "SK Hynix SO-DIMM 8 GB 3200, encaje exacto y 31% más barata; no dice estado, prueba ni envío"
- },
- {
-  "ref": "b3ca791d02cb",
-  "nota": 1,
-  "motivo": "Es una AMD RX 6600, no una RTX 3060 Ti; además rinde menos, aunque el anuncio diga lo contrario"
- },
- {
-  "ref": "0264f8b0e93b",
-  "nota": 5,
-  "motivo": "Samsung 1 TB 24% más barato, pero el enlace del anuncio dice 512 GB; confirma capacidad, modelo, 2280 y salud"
- },
- {
-  "ref": "35e031be2bf5",
-  "nota": 8,
-  "motivo": "ADATA de portátil 16 GB 3200, encaje exacto y 20% más barata; no dice estado, prueba ni envío"
- },
- {
-  "ref": "850ebd466b2e",
-  "nota": 5,
-  "motivo": "Ramaxel SO-DIMM 8 GB, pero a 2666 MHz y solo 14% más barata; estado sin detallar"
- }
+  {
+    "ref": "21dc94cf90dd",
+    "nota": 6,
+    "motivo": "SO-DIMM 8 GB a 20 € la unidad, 31% más barata y con envío; va a 2666 y no detalla el estado"
+  },
+  {
+    "ref": "b64070ab6fe1",
+    "nota": 5,
+    "motivo": "SO-DIMM 8 GB 3200, encaje exacto, pero a precio de mercado (30 €) y sin marca, estado ni envío indicados"
+  }
 ]
