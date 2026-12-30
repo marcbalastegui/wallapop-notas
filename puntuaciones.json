@@ -1,27 +1,7 @@
 [
   {
-    "ref": "60eac01ac413",
-    "nota": 1,
-    "motivo": "Averiada: artefactos en la imagen y se vende para piezas o reparar"
-  },
-  {
-    "ref": "915efc19f391",
-    "nota": 7,
-    "motivo": "Fanxiang S501Q 1 TB NVMe 2280, encaje exacto y 31% más barato; no indica salud, uso ni envío"
-  },
-  {
-    "ref": "dae48964bcb8",
-    "nota": 8,
-    "motivo": "RTX 3060 Ti Founders 8 GB, encaje exacto y 29% más barata; dice que funciona perfecta, sin pruebas ni envío indicado"
-  },
-  {
-    "ref": "44c014b47f27",
-    "nota": 3,
-    "motivo": "RTX 3060 12 GB con dos aspas del ventilador rotas; funciona, pero tiene defecto y solo baja un 23%"
-  },
-  {
-    "ref": "100c352c0477",
-    "nota": 4,
-    "motivo": "SK Hynix SO-DIMM 8 GB a 2400 MHz, lenta para el EliteBook y a precio de mercado"
+    "ref": "17ffd8f015c2",
+    "nota": 2,
+    "motivo": "Crucial SO-DIMM 3200 precintada, pero es un módulo de 8 GB y buscas uno de 16 GB; dos de 8 tampoco sirven"
   }
 ]
