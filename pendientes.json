@@ -1,4 +1,16 @@
 {
- "generated": 1798632695.8493197,
- "ofertas": []
+ "generated": 1798637489.1997027,
+ "ofertas": [
+  {
+   "ref": "2c87a3326bb4",
+   "watch": "SSD NVMe 1TB",
+   "id": "qjw2l4v1ykjo",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD Western Digital Green SN3000 1TB NVMe",
+   "precio_eur": 90.0,
+   "comparacion": "35% por debajo de la mediana (137 EUR)",
+   "descripcion": "Disco SSD NVMe de la serie Green de Western Digital, con formato compacto.\n\n- Capacidad de 1TB.\n- Modelo SN3000.",
+   "url": "https://es.wallapop.com/item/ssd-western-digital-green-sn3000-1tb-nvme-1339551429"
+  }
+ ]
 }
