@@ -1,5 +1,5 @@
 {
- "generated": 1798656688.8391652,
+ "generated": 1798657087.816683,
  "ofertas": [
   {
    "ref": "149326a8a7f0",
@@ -44,6 +44,17 @@
    "comparacion": "17% por debajo de la mediana (60 EUR)",
    "descripcion": "Módulo de memoria RAM SO-DIMM DDR4 de 16GB, con formato compacto para portátiles.\n\n- Velocidad PC4-3200AA.\n- Configuración 1RX8.",
    "url": "https://es.wallapop.com/item/modulo-ram-so-dimm-ddr4-16gb-micron-1339614591"
+  },
+  {
+   "ref": "3d674a7b7437",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "mznw42ypk7zn",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Crucial 8GB DDR4-3200 SODIMM CL22",
+   "precio_eur": 40.0,
+   "comparacion": "38% por encima de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM Crucial de 8GB, formato SODIMM para portátiles.\n\n- Tipo DDR4-3200.\n- Latencia CL22.\n- Voltaje 1.2V.",
+   "url": "https://es.wallapop.com/item/memoria-ram-crucial-8gb-ddr4-3200-sodimm-cl22-1339676773"
   }
  ]
 }
