@@ -1,27 +1,7 @@
 [
- {
-  "ref": "68285c0ab648",
-  "nota": 1,
-  "motivo": "Averiada: da imagen a veces y se apaga, se vende para reparar; el enlace además dice RTX 3090"
- },
- {
-  "ref": "9b80b46fa132",
-  "nota": 2,
-  "motivo": "Kit de 2x8 GB, no un módulo de 16 GB, y además a 2666 MHz"
- },
- {
-  "ref": "2fddf8ace6e7",
-  "nota": 1,
-  "motivo": "Cuatro módulos de 4 GB, no uno de 16 GB; velocidad sin indicar"
- },
- {
-  "ref": "3342df89a961",
-  "nota": 5,
-  "motivo": "Samsung SO-DIMM 8 GB, encaja pero va a 2666 MHz, a precio de mercado y sin detallar estado"
- },
- {
-  "ref": "ffc29056ec52",
-  "nota": 4,
-  "motivo": "Samsung SO-DIMM 8 GB, solo 2400 MHz, a precio de mercado y sin detallar estado"
- }
+  {
+    "ref": "2c87a3326bb4",
+    "nota": 7,
+    "motivo": "WD Green SN3000 1 TB NVMe, encaja y 35% más barato; faltan estado, salud, formato 2280 y envío"
+  }
 ]
