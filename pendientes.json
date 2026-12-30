@@ -1,4 +1,16 @@
 {
- "generated": 1798625484.4189374,
- "ofertas": []
+ "generated": 1798626690.3120933,
+ "ofertas": [
+  {
+   "ref": "68285c0ab648",
+   "watch": "RTX 3060 12GB",
+   "id": "pzpd82w279z3",
+   "busco": "Tarjeta grafica NVIDIA GeForce RTX 3060 de 12 GB, sola (no un PC completo), funcionando y sin defectos.",
+   "titulo": "Tarjeta Gráfica Zotac RTX 3060",
+   "precio_eur": 75.0,
+   "comparacion": "79% por debajo de la mediana (350 EUR)",
+   "descripcion": "Tarjeta gráfica Zotac  rtx 3060 12 gigas para reparar aveces da imagen y se apaga\n\n- Sistema de doble ventilador.\n- Conexión PCIe integrada.",
+   "url": "https://es.wallapop.com/item/tarjeta-grafica-zotac-rtx-3090-1339507274"
+  }
+ ]
 }
