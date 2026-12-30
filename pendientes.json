@@ -1,6 +1,39 @@
 {
- "generated": 1798654310.1185606,
+ "generated": 1798656688.8391652,
  "ofertas": [
+  {
+   "ref": "149326a8a7f0",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "qzm7ger3yxzv",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Samsung 8GB DDR4 2666 SODIMM",
+   "precio_eur": 18.0,
+   "comparacion": "38% por debajo de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM SODIMM para portátiles.\n\n- Capacidad de 8GB.\n- Tecnología DDR4.\n- Velocidad de 2666MHz.",
+   "url": "https://es.wallapop.com/item/memoria-ram-samsung-8gb-ddr4-2666-sodimm-1339671856"
+  },
+  {
+   "ref": "a1082548d3b5",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "xzoxk2nynwz9",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Samsung 8GB DDR4 3200 SODIMM",
+   "precio_eur": 20.0,
+   "comparacion": "31% por debajo de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM SODIMM para portátil, con un diseño compacto y funcional.\n\n- Capacidad de 8GB.\n- Velocidad de 3200MHz.\n- Formato DDR4.",
+   "url": "https://es.wallapop.com/item/memoria-ram-samsung-8gb-ddr4-3200-sodimm-1339669357"
+  },
+  {
+   "ref": "8a80019df67d",
+   "watch": "SSD NVMe 1TB",
+   "id": "0j2n9455dejy",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD NVMe 1TB Silicon Power A80 M.2 Gen3 Salud 96%",
+   "precio_eur": 99.0,
+   "comparacion": "24% por debajo de la mediana (130 EUR)",
+   "descripcion": "SSD NVMe 1TB Silicon Power A80 M.2 PCIe Gen3, salud 96% Bueno en CrystalDiskInfo, formateado y vacio 931GB. Funciona perfecto. Envio disponible y entrega en mano en Barcelona. Se puede probar en persona. No acepto cambios.",
+   "url": "https://es.wallapop.com/item/ssd-nvme-1tb-silicon-power-a80-m-2-gen3-salud-96-1339668083"
+  },
   {
    "ref": "13949f16e9db",
    "watch": "RAM SO-DIMM DDR4 16GB",
