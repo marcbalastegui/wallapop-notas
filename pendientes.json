@@ -1,5 +1,5 @@
 {
- "generated": 1798642285.6387236,
+ "generated": 1798644715.8114247,
  "ofertas": [
   {
    "ref": "994537907bad",
@@ -22,6 +22,17 @@
    "comparacion": "31% por debajo de la mediana (29 EUR)",
    "descripcion": "Módulo de memoria RAM SODIMM con formato compacto, diseñado para portátiles.\n\n- Capacidad de 8GB.\n- Tecnología DDR4.\n- Velocidad de 2666MHz.",
    "url": "https://es.wallapop.com/item/1x-8gb-ddr4-2666-sodimm-kingston-dario-1339599132"
+  },
+  {
+   "ref": "64d0c8482db4",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "xzoxk2mp47z9",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Pack 16GB RAM (2x8GB) DDR4 2666MHz SO-DIMM",
+   "precio_eur": 45.0,
+   "comparacion": "26% por debajo de la mediana (61 EUR)",
+   "descripcion": "Vendo dos módulos de memoria RAM DDR4 para portátiles y mini PC compatibles.\n\n• Kingston 8 GB — KCP426SS8/8.\n• Samsung 8 GB — M471A1K43CB1-CTD.\n\nCaracterísticas:\n\n- Capacidad total: 16 GB (2x8 GB).\n- Frecuencia: 2666 MHz.\n- Formato: SO-DIMM.\n- Latencia: CL19.\n- Voltaje: 1,2 V.\n\nAmbas memorias están probadas y funcionan perfectamente. Se entregan con sus respectivas cajas protectoras.\n\nPrecios:\n\n- Una unidad: 25 €.\n- Ambas unidades: 45 €.\n\nPosibilidad de venta conjunta o por separado. Envíos por Wallapop.",
+   "url": "https://es.wallapop.com/item/pack-16gb-ram-2x8gb-ddr4-2666mhz-so-dimm-1339612257"
   },
   {
    "ref": "257c427b5109",
@@ -55,6 +66,17 @@
    "comparacion": "14% por debajo de la mediana (29 EUR)",
    "descripcion": "Módulo de memoria RAM de 8GB con formato compacto, ideal para ampliar la capacidad de un ordenador portátil.\n\n- Tipo DDR4-3200.\n- Configuración 1Rx8.\nDesmontada de un HP Pavillion 15s-fq2172ns",
    "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-3200-ramaxel-1339592673"
+  },
+  {
+   "ref": "a7c7ef4d34e5",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "mznw4273vyzn",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Samsung 8GB DDR4 2666 SO-DIMM portátil",
+   "precio_eur": 25.0,
+   "comparacion": "14% por debajo de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM Samsung de 8 GB para portátil.\n\n- Formato SO-DIMM DDR4 de 260 pines\n- Velocidad: 2666 MT/s\n- Especificación: 1Rx8 PC4-2666V-SC1-11\n- Voltaje: 1,2 V\n- Incluye estuche protector de plástico\n\nEntrega en mano en Salamanca o envío por Wallapop.",
+   "url": "https://es.wallapop.com/item/memoria-ram-samsung-8gb-ddr4-para-portatil-1339562973"
   }
  ]
 }
