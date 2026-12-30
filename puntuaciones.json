@@ -1,7 +1,37 @@
 [
   {
-    "ref": "2c87a3326bb4",
+    "ref": "994537907bad",
+    "nota": 8,
+    "motivo": "SO-DIMM 16 GB probada y 43% más barata; confirma que la unidad sea de 3200 y no 2400, y que haga envío"
+  },
+  {
+    "ref": "d6634431173f",
+    "nota": 5,
+    "motivo": "Kingston SO-DIMM 8 GB, 31% más barata, pero va a 2666 y no indica estado ni envío"
+  },
+  {
+    "ref": "64d0c8482db4",
+    "nota": 3,
+    "motivo": "Es un kit 2x8 GB a 2666, no un módulo de 16 GB; probado y con envío"
+  },
+  {
+    "ref": "257c427b5109",
+    "nota": 8,
+    "motivo": "Kingston NV3 1 TB Gen4 casi nuevo, 26% más barato; falta captura de salud y confirmar envío"
+  },
+  {
+    "ref": "84b972824a36",
+    "nota": 4,
+    "motivo": "SO-DIMM 8 GB probada y 24% más barata, pero solo a 2133, 2400 o 2666 según unidad"
+  },
+  {
+    "ref": "9aa34abc263d",
     "nota": 7,
-    "motivo": "WD Green SN3000 1 TB NVMe, encaja y 35% más barato; faltan estado, salud, formato 2280 y envío"
+    "motivo": "Ramaxel SO-DIMM 8 GB 3200, encaje exacto y 14% más barata; no dice si está probada"
+  },
+  {
+    "ref": "a7c7ef4d34e5",
+    "nota": 5,
+    "motivo": "Samsung SO-DIMM 8 GB con envío, pero va a 2666, solo 14% más barata y sin estado indicado"
   }
 ]
