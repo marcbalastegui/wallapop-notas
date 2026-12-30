@@ -1,4 +1,16 @@
 {
- "generated": 1798671074.7696543,
- "ofertas": []
+ "generated": 1798673492.2668483,
+ "ofertas": [
+  {
+   "ref": "17ffd8f015c2",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "e657mqymogjo",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "RAM Crucial 8GB DDR4 3200 SODIMM Nueva Precintada",
+   "precio_eur": 50.0,
+   "comparacion": "19% por debajo de la mediana (62 EUR)",
+   "descripcion": "Módulo de memoria RAM Crucial de 8 GB DDR4-3200 (PC4-25600) SO-DIMM para portátil, CL22, referencia CT8G4SFRA32A. Nuevo y precintado, sin abrir.\n\nCompatible con portátiles y mini PC con ranura DDR4 SO-DIMM. Si tu equipo es de 2400 o 2666 MHz también funciona: se ajusta automáticamente a esa velocidad.\n\nIdeal para ampliar a 16 GB en doble canal junto a otro módulo de 8 GB. Tengo varias unidades. Envío por Wallapop.",
+   "url": "https://es.wallapop.com/item/ram-crucial-8gb-ddr4-3200-sodimm-nueva-precintada-1339739572"
+  }
+ ]
 }
