@@ -1,17 +1,27 @@
 [
-  {
-    "ref": "7d32ff35ede2",
-    "nota": 7,
-    "motivo": "Teclast NVMe 2280 de 1 TB, 26% más barato y con pocas horas según el vendedor; marca básica, sin captura de salud"
-  },
-  {
-    "ref": "2fab139ad4dc",
-    "nota": 6,
-    "motivo": "GenMachine NVMe de 1 TB, 26% más barato; marca poco conocida, no confirma que sea 2280 ni enseña la salud"
-  },
-  {
-    "ref": "85d5b78016ba",
-    "nota": 5,
-    "motivo": "Kingston SO-DIMM de 8 GB compatible, pero a 2666 MHz en vez de 3200, solo 14% más barata y sin estado indicado"
-  }
+ {
+  "ref": "68285c0ab648",
+  "nota": 1,
+  "motivo": "Averiada: da imagen a veces y se apaga, se vende para reparar; el enlace además dice RTX 3090"
+ },
+ {
+  "ref": "9b80b46fa132",
+  "nota": 2,
+  "motivo": "Kit de 2x8 GB, no un módulo de 16 GB, y además a 2666 MHz"
+ },
+ {
+  "ref": "2fddf8ace6e7",
+  "nota": 1,
+  "motivo": "Cuatro módulos de 4 GB, no uno de 16 GB; velocidad sin indicar"
+ },
+ {
+  "ref": "3342df89a961",
+  "nota": 5,
+  "motivo": "Samsung SO-DIMM 8 GB, encaja pero va a 2666 MHz, a precio de mercado y sin detallar estado"
+ },
+ {
+  "ref": "ffc29056ec52",
+  "nota": 4,
+  "motivo": "Samsung SO-DIMM 8 GB, solo 2400 MHz, a precio de mercado y sin detallar estado"
+ }
 ]
