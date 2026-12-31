@@ -1,7 +1,12 @@
 [
   {
-    "ref": "17ffd8f015c2",
-    "nota": 2,
-    "motivo": "Crucial SO-DIMM 3200 precintada, pero es un módulo de 8 GB y buscas uno de 16 GB; dos de 8 tampoco sirven"
+    "ref": "491504498a1d",
+    "nota": 5,
+    "motivo": "Apacer SO-DIMM 8 GB compatible, pero a 2666 MHz, solo 7% más barata y sin indicar estado"
+  },
+  {
+    "ref": "24245fc33487",
+    "nota": 5,
+    "motivo": "SO-DIMM 8 GB compatible, pero a 2666 MHz, solo 7% más barata; no indica marca ni estado"
   }
 ]
