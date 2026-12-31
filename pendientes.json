@@ -1,6 +1,17 @@
 {
- "generated": 1798720278.2090878,
+ "generated": 1798722682.0147185,
  "ofertas": [
+  {
+   "ref": "5fba07d516ea",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "ejkp2mrm51zx",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Kit RAM portátil 2x8GB (16GB) SO-DIMM [DDR4 / DDR",
+   "precio_eur": 35.0,
+   "comparacion": "43% por debajo de la mediana (61 EUR)",
+   "descripcion": "Vendo par de módulos de memoria RAM SO-DIMM para computadora portátil (notebook/mini PC), de 8 GB cada uno (16 GB en total), con protección/disipador metálico. Condiciones y detalles: Estado: Usados, extraídos de una laptop en funcionamiento, en excelentes condiciones estéticas (como se muestra en las fotos reales). Capacidad: 8 GB por módulo (2x8 GB = 16 GB). Formato: SO-DIMM para notebooks.",
+   "url": "https://es.wallapop.com/item/kit-ram-portatile-2x8gb-16gb-so-dimm-ddr4-ddr-1339867247"
+  },
   {
    "ref": "ac18c2c5a956",
    "watch": "RAM SO-DIMM DDR4 16GB",
@@ -11,6 +22,17 @@
    "comparacion": "34% por debajo de la mediana (61 EUR)",
    "descripcion": "Pack de dos módulos de memoria RAM SoDimm DDR4 marca Samsung de 8 GB cada uno, total 16 GB, velocidad 2400T Mhz.\nIdeal Dual Channel para ampliar portátil, mini PC, NUC, etc.\nEstán en perfecto estado, probadas y verificado su funcionamiento 100%.\n*SÓLO ATIENDO A GENTE SERIA. ",
    "url": "https://es.wallapop.com/item/16-gb-2x8gb-ddr4-1339855634"
+  },
+  {
+   "ref": "9136d3fac855",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "mznw43p4x0zn",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Samsung 8GB DDR4",
+   "precio_eur": 30.0,
+   "comparacion": "3% por encima de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM de 8GB para portátil, con formato compacto.\n\n- Tipo DDR4.\n- Velocidad 3200MHz.",
+   "url": "https://es.wallapop.com/item/memoria-ram-samsung-8gb-ddr4-1339863897"
   }
  ]
 }
