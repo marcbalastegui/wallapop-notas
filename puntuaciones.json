@@ -1,12 +1,7 @@
 [
   {
-    "ref": "491504498a1d",
-    "nota": 5,
-    "motivo": "Apacer SO-DIMM 8 GB compatible, pero a 2666 MHz, solo 7% más barata y sin indicar estado"
-  },
-  {
-    "ref": "24245fc33487",
-    "nota": 5,
-    "motivo": "SO-DIMM 8 GB compatible, pero a 2666 MHz, solo 7% más barata; no indica marca ni estado"
+    "ref": "ee3fe8a0c989",
+    "nota": 2,
+    "motivo": "Kit de 2x8 GB SO-DIMM, no un módulo de 16 GB; no indica velocidad y parece entrega en mano"
   }
 ]
