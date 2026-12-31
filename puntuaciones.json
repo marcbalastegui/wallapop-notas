@@ -1,7 +1,12 @@
 [
   {
-    "ref": "b14b7959510a",
-    "nota": 4,
-    "motivo": "Crucial SO-DIMM 8 GB compatible y en muy buen estado, pero va a 2666 y está un 38% por encima de la mediana"
+    "ref": "fe85e346a8ce",
+    "nota": 7,
+    "motivo": "Crucial P1 1 TB NVMe 2280, encaje exacto y 24% más barato; es Gen3 y no dice salud, uso ni envío"
+  },
+  {
+    "ref": "016ec1a932f9",
+    "nota": 6,
+    "motivo": "Micron 2210 de 1 TB NVMe Gen3, 23% más barato, pero no confirma si mide 2280 ni la salud"
   }
 ]
