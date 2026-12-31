@@ -1,4 +1,16 @@
 {
- "generated": 1798747668.1393213,
- "ofertas": []
+ "generated": 1798751484.2072988,
+ "ofertas": [
+  {
+   "ref": "016ec1a932f9",
+   "watch": "SSD NVMe 1TB",
+   "id": "v6gompwko5je",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD Micron 1TB NVMe",
+   "precio_eur": 100.0,
+   "comparacion": "23% por debajo de la mediana (130 EUR)",
+   "descripcion": "Disco duro sólido SSD Micron de 1TB de capacidad, modelo 2210.\n\n- Interfaz NVMe PCIe 3.0.\n- Formato M.2.",
+   "url": "https://es.wallapop.com/item/ssd-micron-1tb-nvme-1339966264"
+  }
+ ]
 }
