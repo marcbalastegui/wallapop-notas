@@ -1,27 +1,16 @@
 {
- "generated": 1798753893.5945263,
+ "generated": 1798755085.2799304,
  "ofertas": [
   {
-   "ref": "fe85e346a8ce",
+   "ref": "0d169418a143",
    "watch": "SSD NVMe 1TB",
-   "id": "pj9nd490okze",
+   "id": "wzv29gp5k7jl",
    "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
    "titulo": "SSD Crucial P1 NVMe 1TB M.2 2280",
-   "precio_eur": 99.0,
-   "comparacion": "24% por debajo de la mediana (130 EUR)",
-   "descripcion": "Unidad de almacenamiento SSD Crucial P1 con formato M.2 2280 y diseño compacto.\n\n- Capacidad de 1TB.\n- Interfaz NVMe PCIe Gen3 x4.",
-   "url": "https://es.wallapop.com/item/ssd-crucial-p1-nvme-1tb-m-2-2280-1339968313"
-  },
-  {
-   "ref": "016ec1a932f9",
-   "watch": "SSD NVMe 1TB",
-   "id": "v6gompwko5je",
-   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
-   "titulo": "SSD Micron 1TB NVMe",
    "precio_eur": 100.0,
    "comparacion": "23% por debajo de la mediana (130 EUR)",
-   "descripcion": "Disco duro sólido SSD Micron de 1TB de capacidad, modelo 2210.\n\n- Interfaz NVMe PCIe 3.0.\n- Formato M.2.",
-   "url": "https://es.wallapop.com/item/ssd-micron-1tb-nvme-1339966264"
+   "descripcion": "Unidad de estado sólido SSD Crucial P1 con formato M.2 2280, diseñada para ofrecer un rendimiento eficiente en equipos compatibles.\n\n- Capacidad de 1000GB.\n- Interfaz NVMe PCIe Gen3 x4.",
+   "url": "https://es.wallapop.com/item/ssd-crucial-p1-nvme-1tb-m-2-2280-1339968641"
   }
  ]
 }
