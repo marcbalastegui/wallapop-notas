@@ -1,6 +1,17 @@
 {
- "generated": 1798751484.2072988,
+ "generated": 1798753893.5945263,
  "ofertas": [
+  {
+   "ref": "fe85e346a8ce",
+   "watch": "SSD NVMe 1TB",
+   "id": "pj9nd490okze",
+   "busco": "SSD NVMe M.2 2280 de 1 TB, suelto, con buena salud (poco uso). No sirve SATA.",
+   "titulo": "SSD Crucial P1 NVMe 1TB M.2 2280",
+   "precio_eur": 99.0,
+   "comparacion": "24% por debajo de la mediana (130 EUR)",
+   "descripcion": "Unidad de almacenamiento SSD Crucial P1 con formato M.2 2280 y diseño compacto.\n\n- Capacidad de 1TB.\n- Interfaz NVMe PCIe Gen3 x4.",
+   "url": "https://es.wallapop.com/item/ssd-crucial-p1-nvme-1tb-m-2-2280-1339968313"
+  },
   {
    "ref": "016ec1a932f9",
    "watch": "SSD NVMe 1TB",
