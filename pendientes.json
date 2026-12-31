@@ -1,27 +1,16 @@
 {
- "generated": 1798702293.0767267,
+ "generated": 1798704673.245009,
  "ofertas": [
   {
-   "ref": "491504498a1d",
+   "ref": "3410e9692b21",
    "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "wzv29gn8v4jl",
+   "id": "nzxrde0kgpz2",
    "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM Apacer 8GB DDR4 SODIMM 2666MHz",
-   "precio_eur": 27.0,
-   "comparacion": "7% por debajo de la mediana (29 EUR)",
-   "descripcion": "Módulo de memoria RAM Apacer con formato SODIMM, diseñado para portátiles.\n\n- Capacidad: 8GB.\n- Tipo: DDR4.\n- Velocidad: 2666MHz.\n- Latencia: CL19.",
-   "url": "https://es.wallapop.com/item/memoria-ram-apacer-8gb-ddr4-sodimm-2666mhz-1339775717"
-  },
-  {
-   "ref": "24245fc33487",
-   "watch": "RAM SO-DIMM DDR4 8GB",
-   "id": "ejkp2mkqdpzx",
-   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
-   "titulo": "Memoria RAM 8GB DDR4 SODIMM 2666MHz",
-   "precio_eur": 27.0,
-   "comparacion": "7% por debajo de la mediana (29 EUR)",
-   "descripcion": "Módulo de memoria RAM de 8GB con formato SODIMM, ideal para ampliar la capacidad de portátiles.\n\n- Tecnología DDR4.\n- Velocidad de 2666MHz.\n- Latencia CL19.",
-   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-sodimm-2666mhz-1339775671"
+   "titulo": "Memoria RAM 8GB DDR4 SO-DIMM Transcend",
+   "precio_eur": 20.0,
+   "comparacion": "31% por debajo de la mediana (29 EUR)",
+   "descripcion": "Módulo de memoria RAM Transcend con formato SO-DIMM, diseñado para equipos portátiles.\n\n* Capacidad de 8 GB.\n* Tecnología DDR4 2400 MHz.\n* Voltaje de 1,2 V.",
+   "url": "https://es.wallapop.com/item/memoria-ram-8gb-ddr4-so-dimm-transcend-1339778630"
   }
  ]
 }
