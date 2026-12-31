@@ -1,4 +1,16 @@
 {
- "generated": 1798719075.9758546,
- "ofertas": []
+ "generated": 1798720278.2090878,
+ "ofertas": [
+  {
+   "ref": "ac18c2c5a956",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "8j3pv8228y69",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "16 GB (2x8GB) DDR4",
+   "precio_eur": 40.0,
+   "comparacion": "34% por debajo de la mediana (61 EUR)",
+   "descripcion": "Pack de dos módulos de memoria RAM SoDimm DDR4 marca Samsung de 8 GB cada uno, total 16 GB, velocidad 2400T Mhz.\nIdeal Dual Channel para ampliar portátil, mini PC, NUC, etc.\nEstán en perfecto estado, probadas y verificado su funcionamiento 100%.\n*SÓLO ATIENDO A GENTE SERIA. ",
+   "url": "https://es.wallapop.com/item/16-gb-2x8gb-ddr4-1339855634"
+  }
+ ]
 }
