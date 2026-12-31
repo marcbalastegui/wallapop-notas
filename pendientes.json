@@ -1,4 +1,16 @@
 {
- "generated": 1798726274.6314998,
- "ofertas": []
+ "generated": 1798739023.3714733,
+ "ofertas": [
+  {
+   "ref": "5e97bc0f88fa",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "pzpd8kqndmz3",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "2 Módulos RAM Crucial DDR4 8GB (16GB Total)",
+   "precio_eur": 50.0,
+   "comparacion": "18% por debajo de la mediana (61 EUR)",
+   "descripcion": "Dos módulos de memoria RAM SODIMM DDR4 de la marca Crucial.\n\n- Capacidad de 8GB por módulo, 16GB en total.\n- Velocidad de 2666MHz.\n- Voltaje de 1.2V y latencia CL19.",
+   "url": "https://es.wallapop.com/item/2-modulos-ram-crucial-ddr4-8gb-16gb-total-1339931126"
+  }
+ ]
 }
