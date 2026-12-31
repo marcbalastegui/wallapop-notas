@@ -1,7 +1,32 @@
 [
   {
-    "ref": "8e36db369096",
+    "ref": "5fba07d516ea",
+    "nota": 2,
+    "motivo": "Kit de 2x8 GB, no un módulo de 16 GB; además no indica velocidad ni aclara el tipo de DDR"
+  },
+  {
+    "ref": "ac18c2c5a956",
+    "nota": 2,
+    "motivo": "Kit Samsung de 2x8 GB a 2400, no es un módulo de 16 GB, aunque esté probado y barato"
+  },
+  {
+    "ref": "1e6fe1f54b52",
+    "nota": 4,
+    "motivo": "Crucial SO-DIMM de 16 GB y 26% más barata, pero va a 2400 MHz; estado y envío sin detallar"
+  },
+  {
+    "ref": "defb5a5a9286",
     "nota": 7,
-    "motivo": "SO-DIMM DDR4 8 GB 3200, encaje exacto y 14% más barata; no indica marca, estado ni envío"
+    "motivo": "Micron SO-DIMM 16 GB 3200, encaje exacto y 26% más barata; tienda de Madrid, faltan estado y envío"
+  },
+  {
+    "ref": "9136d3fac855",
+    "nota": 5,
+    "motivo": "Samsung de 8 GB a 3200 para portátil, encaja, pero a precio de mercado y sin indicar estado"
+  },
+  {
+    "ref": "e4e1ac79564b",
+    "nota": 3,
+    "motivo": "Crucial SO-DIMM de 8 GB a solo 2133 MHz, 21% más cara que la mediana y sin indicar estado"
   }
 ]
