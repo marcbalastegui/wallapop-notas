@@ -1,4 +1,16 @@
 {
- "generated": 1798812684.6255312,
- "ofertas": []
+ "generated": 1798817475.604655,
+ "ofertas": [
+  {
+   "ref": "4636707b05c3",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "36e898xqw86d",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "RAM Kingston Fury 16GB (2x8GB) DDR4 SODIMM",
+   "precio_eur": 50.0,
+   "comparacion": "17% por debajo de la mediana (60 EUR)",
+   "descripcion": "Memoria RAM Kingston Fury en formato SODIMM, diseñada para portátiles.\n\n- 16GB de capacidad total, divididos en dos módulos de 8GB.\n- Tecnología DDR4.\n- Velocidad de 3200MT/s.\n- Incluye embalaje original.",
+   "url": "https://es.wallapop.com/item/ram-kingston-fury-16gb-2x8gb-ddr4-sodimm-1340111863"
+  }
+ ]
 }
