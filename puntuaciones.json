@@ -1,7 +1,17 @@
 [
   {
-    "ref": "4636707b05c3",
-    "nota": 3,
-    "motivo": "Kit Kingston Fury 2x8 GB a 3200, 17% más barato, pero no es el módulo único de 16 GB que buscas"
+    "ref": "6c54087a1597",
+    "nota": 8,
+    "motivo": "Kingston SO-DIMM 8 GB 3200, encaje exacto y 33% más barata; faltan estado, prueba de funcionamiento y envío"
+  },
+  {
+    "ref": "c1a0786720a0",
+    "nota": 8,
+    "motivo": "Samsung PM9A1 1 TB Gen4, buen precio (23% menos) y poco uso según el vendedor; falta captura de la salud y confirmar envío"
+  },
+  {
+    "ref": "453a8f822ddd",
+    "nota": 2,
+    "motivo": "Son dos módulos de 8 GB a 3200, no el módulo único de 16 GB que busca"
   }
 ]
