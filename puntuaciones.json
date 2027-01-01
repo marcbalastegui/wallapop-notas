@@ -1,37 +1,7 @@
 [
- {
-  "ref": "2588334af1d9",
-  "nota": 6,
-  "motivo": "Samsung SO-DIMM 8 GB a 10 €, 66% más barata, pero a 2666 y sin detallar estado ni envío"
- },
- {
-  "ref": "9f22d17746f9",
-  "nota": 3,
-  "motivo": "Kit 2x8 GB a 3200 en buen estado, pero no es el módulo único de 16 GB que buscas"
- },
- {
-  "ref": "dc880a4de183",
-  "nota": 2,
-  "motivo": "Kit 2x8 GB a 2666, no es un módulo único de 16 GB y tampoco llega a 3200"
- },
- {
-  "ref": "827222bf6f40",
-  "nota": 5,
-  "motivo": "Ramaxel SO-DIMM 8 GB, pero a 2666 y solo 14% más barata; estado sin detallar"
- },
- {
-  "ref": "f78aff76c9ba",
-  "nota": 5,
-  "motivo": "Kingston SO-DIMM 8 GB usada, a 2666 y a precio de mercado; no dice si está probada"
- },
- {
-  "ref": "ba4ccb654960",
-  "nota": 5,
-  "motivo": "Transcend SO-DIMM 8 GB, a 2666 y justo a precio de mercado; estado sin detallar"
- },
- {
-  "ref": "f87b821780c8",
-  "nota": 4,
-  "motivo": "Lote de dos módulos de 8 GB a 2666 cuando buscas uno; sale a 19,50 € cada uno, estado sin detallar"
- }
+  {
+    "ref": "4636707b05c3",
+    "nota": 3,
+    "motivo": "Kit Kingston Fury 2x8 GB a 3200, 17% más barato, pero no es el módulo único de 16 GB que buscas"
+  }
 ]
