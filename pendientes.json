@@ -1,5 +1,5 @@
 {
- "generated": 1798824683.8134196,
+ "generated": 1798825880.0149546,
  "ofertas": [
   {
    "ref": "6c54087a1597",
@@ -22,6 +22,17 @@
    "comparacion": "23% por debajo de la mediana (130 EUR)",
    "descripcion": "Disco SSD Samsung PM9A1 con formato M.2 - Capacidad de 1TB. - Interfaz NVMe PCIe Gen4x4 - Versión OEM del Samsung 980 Pro - Poco uso - Velocidad de lectura 7,000 MB/s - Velocidad de escritura 5,100 MB/s - Durabilidad 600 TBW",
    "url": "https://es.wallapop.com/item/ssd-samsung-pm9a1-1tb-nvme-pcie-gen4x4-1340144339"
+  },
+  {
+   "ref": "453a8f822ddd",
+   "watch": "RAM SO-DIMM DDR4 16GB",
+   "id": "vjr4y445196k",
+   "busco": "Un modulo SO-DIMM DDR4 de 16 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "2 Módulos de Memoria RAM Lenovo",
+   "precio_eur": 47.0,
+   "comparacion": "22% por debajo de la mediana (60 EUR)",
+   "descripcion": "Dos módulos Samsung M471A1G44AB0-CWE, con estas características:\nCapacidad: 8 GB cada uno (16 GB en total).\nTipo: DDR4.\nFrecuencia: 3200 MHz.\nFormato: SO-DIMM (portátiles y mini-PC).\nConfiguración: 1Rx16.\nVoltaje: 1,2 V.\n\n- Set de 2 unidades.\n- Conectores dorados.",
+   "url": "https://es.wallapop.com/item/2-modulos-de-memoria-ram-lenovo-1340150043"
   }
  ]
 }
