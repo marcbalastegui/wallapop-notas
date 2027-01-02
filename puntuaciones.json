@@ -1,7 +1,17 @@
 [
   {
-    "ref": "e3bcd59490ba",
+    "ref": "7826fc8e7c30",
+    "nota": 5,
+    "motivo": "SO-DIMM 8 GB a mitad de precio, pero va a 2400 en vez de 3200 y no detalla estado"
+  },
+  {
+    "ref": "82af99601065",
     "nota": 6,
-    "motivo": "Kingston SO-DIMM 8 GB en uso y 17% más barata, pero no dice la velocidad; vende dos y no aclara si 25 € es por módulo."
+    "motivo": "Samsung SO-DIMM 16 GB, 17% más barata, pero a 2666 en vez de 3200 y sin detallar estado"
+  },
+  {
+    "ref": "af333bf42ebc",
+    "nota": 6,
+    "motivo": "SK Hynix SO-DIMM 16 GB, 17% más barata, pero a 2666 en vez de 3200 y sin detallar estado"
   }
 ]
