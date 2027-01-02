@@ -1,4 +1,16 @@
 {
- "generated": 1798846281.757755,
- "ofertas": []
+ "generated": 1798851084.118723,
+ "ofertas": [
+  {
+   "ref": "e3bcd59490ba",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "wzyyey0d2pz5",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM DDR4 SO-DIMM 8 GB",
+   "precio_eur": 25.0,
+   "comparacion": "17% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 diseñado para ordenadores portátiles.\n\n- Marca Kingston.\n- Formato SO-DIMM.\n- Funcionan (las uso actualmente) \n- Se vende por ampliación\n- Precio mínimo \n- Se venden las dos \n",
+   "url": "https://es.wallapop.com/item/memoria-ram-ddr4-so-dimm-8-gb-1340250544"
+  }
+ ]
 }
