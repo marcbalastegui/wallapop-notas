@@ -1,5 +1,5 @@
 {
- "generated": 1798900281.6791275,
+ "generated": 1798902703.8092248,
  "ofertas": [
   {
    "ref": "96789a2e94d0",
@@ -11,6 +11,28 @@
    "comparacion": "17% por debajo de la mediana (60 EUR)",
    "descripcion": "Módulos de memoria RAM SO-DIMM DDR4 con una capacidad de 16GB y una velocidad de 3200MHz, ideales para ampliar la capacidad de portátiles.\n\n- Formato SO-DIMM.\n- Frecuencia de 3200MHz.\n- Formato compacto para portátiles.\n\nDispongo de varias unidades, tanto Single Rank como Dual Rank y distintas marcas. \n\nSi lo vas a emparejar con algún otro que ya tengas, dime la referencia o el modelo del que ya tienes y te enviaré uno compatible. \n\nSi quieres dos, te los envío iguales y si no quedan iguales, similares para que funcionen bien entre sí.\n\nTodos los módulos están testeados y probados.\n\n",
    "url": "https://es.wallapop.com/item/memoria-ram-so-dimm-ddr4-16gb-3200-1340464778"
+  },
+  {
+   "ref": "46073fe43403",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "w67x877dp7jx",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM DDR4 8GB",
+   "precio_eur": 25.0,
+   "comparacion": "17% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM DDR4 con una capacidad de 8GB, diseñado para portátiles.\n\n- Formato SO-DIMM.\n- Componentes visibles en la placa verde.",
+   "url": "https://es.wallapop.com/item/memoria-ram-ddr4-8gb-1340487152"
+  },
+  {
+   "ref": "96740cda3db2",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "v6gom77o12je",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Lexar 8GB DDR4 3200MHz",
+   "precio_eur": 35.0,
+   "comparacion": "17% por encima de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM Lexar de 8GB, formato SO-DIMM para ordenador portátil.\n\n- Tecnología DDR4.\n- Velocidad de 3200 MHz.\n- Voltaje de 1.2V.\n- Presentada en su blíster original.",
+   "url": "https://es.wallapop.com/item/memoria-ram-lexar-8gb-ddr4-3200mhz-1340489740"
   }
  ]
 }
