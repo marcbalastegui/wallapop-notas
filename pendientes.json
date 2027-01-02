@@ -1,5 +1,5 @@
 {
- "generated": 1798891888.0967047,
+ "generated": 1798897882.11128,
  "ofertas": [
   {
    "ref": "1b67d2fae797",
@@ -22,6 +22,17 @@
    "comparacion": "33% por debajo de la mediana (30 EUR)",
    "descripcion": "Módulo de memoria RAM DDR4 de 8GB en formato SODIMM, ideal para ampliar la capacidad de portátiles.\n\n- Velocidad de 2400T.\n- Configuración 1Rx8.",
    "url": "https://es.wallapop.com/item/memoria-ram-samsung-8gb-ddr4-sodimm-1340241382"
+  },
+  {
+   "ref": "ace6d318bc36",
+   "watch": "RAM SO-DIMM DDR4 8GB",
+   "id": "36e89px0gq6d",
+   "busco": "Un modulo SO-DIMM DDR4 de 8 GB (3200 MHz ideal) para un portatil HP EliteBook 845 G8. No sirve DIMM de sobremesa, DDR3, DDR5, ECC ni RDIMM.",
+   "titulo": "Memoria RAM Micron 8GB DDR4 2400MHz SO-DIMM",
+   "precio_eur": 25.0,
+   "comparacion": "17% por debajo de la mediana (30 EUR)",
+   "descripcion": "Módulo de memoria RAM Micron con formato SO-DIMM, diseñado para portátiles.\n\n- Capacidad de 8 GB.\n- Tecnología DDR4.\n- Velocidad de 2400 MHz.\n\nIdeal para ampliar la memoria de portátiles compatibles. Se entrega con estuche protector. Posibilidad de entrega en mano en Valdemoro o envío por Wallapop.",
+   "url": "https://es.wallapop.com/item/memoria-ram-micron-8gb-ddr4-2400mhz-so-dimm-1340441015"
   },
   {
    "ref": "213e790b24e6",
