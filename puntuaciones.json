@@ -1,17 +1,12 @@
 [
   {
-    "ref": "96789a2e94d0",
-    "nota": 8,
-    "motivo": "SO-DIMM 16 GB 3200, encaje exacto y 17% más barata; dice que está testeada, falta confirmar envío y marca"
+    "ref": "9d5d7edfd316",
+    "nota": 2,
+    "motivo": "Kit Micron de 2x8 GB, no un módulo único de 16 GB; no se venden por separado."
   },
   {
-    "ref": "46073fe43403",
-    "nota": 6,
-    "motivo": "SO-DIMM 8 GB DDR4 un 17% más barata, pero no indica velocidad ni estado; pide foto de la etiqueta"
-  },
-  {
-    "ref": "96740cda3db2",
-    "nota": 5,
-    "motivo": "Lexar SO-DIMM 8 GB 3200 en su blíster, encaje exacto, pero un 17% más cara que la mediana"
+    "ref": "f0be38c48a74",
+    "nota": 4,
+    "motivo": "Kingston SO-DIMM 8 GB 3200 nueva y precintada, encaje exacto, pero 27% más cara que la mediana."
   }
 ]
