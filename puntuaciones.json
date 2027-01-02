@@ -1,17 +1,12 @@
 [
   {
-    "ref": "7826fc8e7c30",
+    "ref": "0c74462f46cc",
+    "nota": 4,
+    "motivo": "Transcend SO-DIMM 8 GB, 33% más barata, pero solo 2400 MHz; no indica estado ni prueba"
+  },
+  {
+    "ref": "a458d42ecc46",
     "nota": 5,
-    "motivo": "SO-DIMM 8 GB a mitad de precio, pero va a 2400 en vez de 3200 y no detalla estado"
-  },
-  {
-    "ref": "82af99601065",
-    "nota": 6,
-    "motivo": "Samsung SO-DIMM 16 GB, 17% más barata, pero a 2666 en vez de 3200 y sin detallar estado"
-  },
-  {
-    "ref": "af333bf42ebc",
-    "nota": 6,
-    "motivo": "SK Hynix SO-DIMM 16 GB, 17% más barata, pero a 2666 en vez de 3200 y sin detallar estado"
+    "motivo": "Samsung SO-DIMM 8 GB a 2666 MHz, solo 10% más barata; sacada de un despiece y sin prueba indicada"
   }
 ]
