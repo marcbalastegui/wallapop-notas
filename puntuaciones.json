@@ -1,37 +1,17 @@
 [
   {
-    "ref": "1b67d2fae797",
-    "nota": 9,
-    "motivo": "Samsung de portátil 8 GB 3200 a mitad de precio; merece mirarla ya, pero no indica estado ni envío"
+    "ref": "96789a2e94d0",
+    "nota": 8,
+    "motivo": "SO-DIMM 16 GB 3200, encaje exacto y 17% más barata; dice que está testeada, falta confirmar envío y marca"
   },
   {
-    "ref": "c2c91927b219",
-    "nota": 4,
-    "motivo": "SO-DIMM 8 GB un 33% más barata, pero va a 2400 MHz y no dice el estado"
+    "ref": "46073fe43403",
+    "nota": 6,
+    "motivo": "SO-DIMM 8 GB DDR4 un 17% más barata, pero no indica velocidad ni estado; pide foto de la etiqueta"
   },
   {
-    "ref": "ace6d318bc36",
-    "nota": 4,
-    "motivo": "Micron SO-DIMM 8 GB con envío, pero a 2400 MHz y solo 17% más barata"
-  },
-  {
-    "ref": "213e790b24e6",
+    "ref": "96740cda3db2",
     "nota": 5,
-    "motivo": "ADATA SO-DIMM 8 GB a 2666 MHz, casi a precio de mercado y sin detallar el estado"
-  },
-  {
-    "ref": "a35b869ab0c7",
-    "nota": 6,
-    "motivo": "Samsung de portátil 8 GB 3200, encaje exacto pero a precio de mercado y sin detallar el estado"
-  },
-  {
-    "ref": "10595cb8738e",
-    "nota": 6,
-    "motivo": "Micron SO-DIMM 8 GB 3200 en perfecto estado y con envío, pero 7% por encima de la mediana"
-  },
-  {
-    "ref": "1b4b725fb019",
-    "nota": 3,
-    "motivo": "Kingston SO-DIMM 8 GB a 2400 MHz y 17% más cara que la mediana; precio negociable"
+    "motivo": "Lexar SO-DIMM 8 GB 3200 en su blíster, encaje exacto, pero un 17% más cara que la mediana"
   }
 ]
